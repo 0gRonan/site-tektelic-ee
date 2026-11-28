@@ -45,9 +45,9 @@ Operator: **E2Technologies OÜ** (official register name: E2TECHNOLOGIES OÜ).
 
 ## TODO / unknown facts (before launch)
 
-- Privacy policy (`/privaatsuspoliitika/`): drafted for a site with **no form, no cookies, no analytics** (mailto only), with E2Technologies OÜ as controller. Needs legal review before launch; update it if a form, analytics or newsletter is added, or if the company becomes VAT-registered.
+- Privacy policy (`/privaatsuspoliitika/`): covers the contact form and mailto fallback, with E2Technologies OÜ as controller. **Needs legal review before launch.** Update it if a live form endpoint, analytics or newsletter is added, or if the company becomes VAT-registered.
 - Product and solution copy is adapted from tektelic.lv / tektelic.lt (Estonian translation); no references, client names, prices or certifications were added. Have a native speaker proofread before launch.
-- No contact form backend (no paid service): contact is `mailto:`.
+- Contact form: UI is live on `/kontakt/` and the home contact block. `_config.yml` → `contact_form_endpoint` is empty, so submit opens a prefilled `mailto:` to `info@0gbaltics.com`. Do not put secrets in this public repo; the endpoint URL would be public. Wire a backend only after Chairman approval.
 - Blog articles are Estonian translations of the 6 LV articles (same dates and images).
 
 ## DNS

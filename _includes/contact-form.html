@@ -1,0 +1,119 @@
+<div class="contact-form-wrap">
+  <p class="form-status form-status-ok" hidden role="status"></p>
+  <p class="form-status form-status-err" hidden role="alert"></p>
+<form class="contact-form" id="contact-form" novalidate
+      data-endpoint="{{ site.contact_form_endpoint }}"
+      data-email="{{ site.contact_email }}"
+      action="mailto:{{ site.contact_email }}"
+      method="post" enctype="text/plain">
+  <input type="hidden" name="lead_type" value="quote">
+  <input type="hidden" name="source" value="tektelic.ee">
+
+  <div class="hp" aria-hidden="true">
+    <label for="website">Website</label>
+    <input id="website" type="text" name="website" tabindex="-1" autocomplete="off">
+  </div>
+
+  <div class="form-row">
+    <div class="field">
+      <label for="full_name">Nimi ja perekonnanimi <span class="req">*</span></label>
+      <input id="full_name" name="full_name" type="text" autocomplete="name" required placeholder="Teie nimi ja perekonnanimi">
+      <p class="field-error" hidden></p>
+    </div>
+    <div class="field">
+      <label for="company">Ettevõte / organisatsioon <span class="req">*</span></label>
+      <input id="company" name="company" type="text" autocomplete="organization" required placeholder="Ettevõtte nimi">
+      <p class="field-error" hidden></p>
+    </div>
+  </div>
+
+  <div class="form-row">
+    <div class="field">
+      <label for="email">E-post <span class="req">*</span></label>
+      <input id="email" name="email" type="email" autocomplete="email" required placeholder="nimi@ettevote.ee">
+      <p class="field-error" hidden></p>
+    </div>
+    <div class="field">
+      <label for="phone">Telefon <span class="opt">(ei ole kohustuslik)</span></label>
+      <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+372 …">
+      <p class="field-error" hidden></p>
+    </div>
+  </div>
+
+  <div class="field">
+    <label for="prospect_type">Teie profiil <span class="req">*</span></label>
+    <select id="prospect_type" name="prospect_type" required>
+      <option value="" disabled selected>Valige…</option>
+      <option value="end_customer">Lõppklient</option>
+      <option value="integrator_installer">Integraator / paigaldaja</option>
+      <option value="distributor_reseller">Levitaja / edasimüüja</option>
+      <option value="consultant">Projekteerija / konsultant</option>
+      <option value="public_organisation">Avaliku sektori organisatsioon</option>
+      <option value="other">Muu</option>
+    </select>
+    <p class="field-error" hidden></p>
+  </div>
+
+  <fieldset class="field">
+    <legend>Mis teid huvitab? <span class="opt">(võite valida mitu)</span> <span class="req">*</span></legend>
+    <div class="choices">
+      <label class="choice"><input type="checkbox" name="interest" value="sensors"> <span>Andurid</span></label>
+      <label class="choice"><input type="checkbox" name="interest" value="lorawan_gateways"> <span>LoRaWAN-lüüsid</span></label>
+      <label class="choice"><input type="checkbox" name="interest" value="indoor_air_quality"> <span>CO₂ ja õhukvaliteedi seire</span></label>
+      <label class="choice"><input type="checkbox" name="interest" value="bms_integration"> <span>BMS-i integreerimine</span></label>
+      <label class="choice"><input type="checkbox" name="interest" value="other_unsure"> <span>Muu / veel täpsustamata</span></label>
+    </div>
+    <p class="field-error" data-for="interest" hidden></p>
+  </fieldset>
+
+  <div class="field">
+    <label for="message">Projekti kirjeldus <span class="opt">(ei ole kohustuslik)</span></label>
+    <textarea id="message" name="message" rows="5" placeholder="Mida soovite jälgida või ühendada? Kirjeldage lühidalt objekti ja oma vajadust."></textarea>
+  </div>
+
+  <details class="more-info">
+    <summary>Lisateave projekti kohta</summary>
+    <div class="form-row more-info-body">
+      <div class="field">
+        <label for="quantity_range">Seadmete ligikaudne arv</label>
+        <select id="quantity_range" name="quantity_range">
+          <option value="">Valige…</option>
+          <option value="1_10">1–10</option>
+          <option value="11_50">11–50</option>
+          <option value="51_200">51–200</option>
+          <option value="over_200">Rohkem kui 200</option>
+          <option value="unsure">Veel ei tea</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="timeline">Planeeritav kasutuselevõtt</label>
+        <select id="timeline" name="timeline">
+          <option value="">Valige…</option>
+          <option value="asap">Esimesel võimalusel</option>
+          <option value="within_3_months">3 kuu jooksul</option>
+          <option value="within_6_months">6 kuu jooksul</option>
+          <option value="exploring">Tutvun praegu võimalustega</option>
+        </select>
+      </div>
+    </div>
+  </details>
+
+  <div class="consents">
+    <label class="consent">
+      <input type="checkbox" name="privacy_consent" value="yes" required>
+      <span>Nõustun, et minu andmeid töödeldakse vastavalt <a href="{{ site.privacy_url | relative_url }}">privaatsuspoliitikale</a>, et minuga selle päringu asjus ühendust võetaks. <span class="req">*</span></span>
+    </label>
+    <p class="field-error" data-for="privacy_consent" hidden></p>
+    <label class="consent">
+      <input type="checkbox" name="marketing_consent" value="yes">
+      <span>Soovin saada uudiseid ja pakkumisi e-posti teel (ei ole kohustuslik).</span>
+    </label>
+  </div>
+
+  <button class="btn btn-lg" type="submit">Küsi pakkumist</button>
+  <noscript>
+    <p class="muted">Vormi saatmiseks on vaja JavaScripti. Võite ka kirjutada aadressil <a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a>.</p>
+  </noscript>
+</form>
+</div>
+<script src="{{ '/assets/js/contact-form.js' | relative_url }}" defer></script>

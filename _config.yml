@@ -20,6 +20,7 @@ legal_lines:
 - Registrikood 17321777
 - Lõõtsa tn 5, Lasnamäe linnaosa, 11415 Tallinn
 contact_email: info@0gbaltics.com
+contact_form_endpoint: ''
 og_image: /assets/img/og-default.png
 nav:
 - label: Tooted

@@ -7,17 +7,8 @@ description: Kirjeldage oma projekti – aitame valida sobivad TEKTELIC LoRaWAN-
 <h1>Võtke meiega ühendust</h1>
 <p class="lead">Rääkige meile oma projektist – aitame valida sobiva LoRaWAN-lahenduse.</p>
 <div class="two-col">
-  <div class="prose">
-    <p>Saatke meile e-kiri aadressil <a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a>. Kiireima vastuse saamiseks kirjeldage lühidalt:</p>
-    <ul>
-      <li>objekti ja selle tüüpi (kontor, kool, ladu, tootmishoone, väli jne);</li>
-      <li>mida soovite mõõta või jälgida;</li>
-      <li>ligikaudset seadmete arvu ja soovitud ajakava;</li>
-      <li>kas andmed tuleb integreerida olemasoleva süsteemiga (nt BMS);</li>
-      <li>teie rolli (lõppklient, integraator, edasimüüja, projekteerija vms).</li>
-    </ul>
-    <p><a class="btn btn-lg" href="mailto:{{ site.contact_email }}?subject={{ 'Pakkumispäring (tektelic.ee)' | uri_escape }}">Kirjuta meile</a></p>
-    <p class="muted">Kirja saatmisel kasutame teie andmeid ainult päringule vastamiseks – vt <a href="{{ site.privacy_url | relative_url }}">{{ site.t.privacy }}</a>.</p>
+  <div>
+    {% include contact-form.html %}
   </div>
   <aside class="card">
     <h2>Otsekontakt</h2>
