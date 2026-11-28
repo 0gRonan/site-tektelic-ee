@@ -18,7 +18,7 @@ layout: default
     <div class="product-media"><img src="{{ img }}" alt="{{ item.name }}" width="600" height="600"></div>
     <div class="product-summary">
       <p class="eyebrow">{{ category.title }}</p>
-      <h1>{{ item.name }}</h1>
+      <h1>{{ page.title }}</h1>
       <p class="lead">{{ item.desc }}</p>
       <p class="actions">
         <a class="btn btn-lg" href="{{ site.contact_url | relative_url }}#contact-form">{{ site.t.cta_button }}</a>
@@ -26,6 +26,18 @@ layout: default
       </p>
     </div>
   </div>
+
+
+  <section class="block" id="hinnaparing">
+    <h2>Hinnapäring (price on request)</h2>
+    {%- if category.id == 'luusid' %}
+    <p>TEKTELIC {{ item.name }} LoRaWAN-lüüsi (gateway) hind on saadaval hinnapäringu alusel (price on request / quote), vastavalt mudelile, raadiokonfiguratsioonile ja paigalduse mahule. Avalikku hinnakirja ega e-poodi me ei pea — koostame pakkumise teie projekti järgi.</p>
+    <p>Lüüsi valikul vaadake ka artiklit <a href="{{ '/blogi/kuidas-valida-lorawan-luus/' | relative_url }}">Kuidas valida LoRaWAN-lüüs projekti jaoks Eestis</a>.</p>
+    {%- else %}
+    <p>TEKTELIC {{ item.name }} hind on saadaval hinnapäringu alusel (price on request / quote). Avalikku hinnakirja me ei avalda — täpsustame mudeli ja koostame pakkumise teie objekti järgi.</p>
+    {%- endif %}
+    <p><a class="btn" href="{{ site.contact_url | relative_url }}#contact-form">{{ site.t.cta_button }}</a></p>
+  </section>
 
   <section class="block" id="specs">
     <h2>Tehnilised andmed</h2>
