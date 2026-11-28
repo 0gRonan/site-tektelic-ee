@@ -24,7 +24,7 @@ description: CO₂ ja õhukvaliteet, ruumide täituvus, veelekked, külmaahela s
     <p class="tags"><strong>Seotud artiklid:</strong>
     {%- for slug in s.articles %}{% for post in site.posts %}{% if post.slug == slug %} <a href="{{ post.url | relative_url }}">{{ post.title }}</a>{% endif %}{% endfor %}{% unless forloop.last %};{% endunless %}{% endfor %}</p>
     {%- endif %}
-    <p><a class="btn" href="mailto:{{ site.contact_email }}?subject={{ 'Konsultatsioon: ' | append: s.title | uri_escape }}">Küsi konsultatsiooni</a></p>
+    <p><a class="btn" href="{{ site.contact_url | relative_url }}#contact-form">Küsi konsultatsiooni</a></p>
   </div>
 </section>
 {%- endfor %}
