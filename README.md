@@ -1,6 +1,6 @@
 # tektelic.ee
 
-TEKTELIC Eesti – website (main site + blog, Estonian) for [tektelic.ee](https://tektelic.ee), operated by 0g Baltics UAB (official TEKTELIC distributor in the Baltics). Static Jekyll site built natively by GitHub Pages (no workflow, no build step to maintain). Content language: `et`.
+TEKTELIC Eesti – website (main site + blog, Estonian) for [tektelic.ee](https://tektelic.ee), operated by E2Technologies OÜ (registry code 17321777, Tallinn). Static Jekyll site built natively by GitHub Pages (no workflow, no build step to maintain). Content language: `et`.
 
 Same approach as the blogs `blog-tektelic-lv` / `blog-tektelic-lt`; built from the shared template (`/workspace/blogs/_template` on the box) plus the overlay in `site_ee_src/`.
 
@@ -33,11 +33,19 @@ Do this only once publication is approved by the Chairman.
 
 Create `_posts/YYYY-MM-DD-your-slug.md` (front matter as in the existing posts: `layout: post`, `title`, `description`, `date`, `slug`, `lang: et`, `image`, `image_alt`, `category`). The slug becomes `https://tektelic.ee/blogi/your-slug/`. Images go in `assets/img/posts/`. A future `date` keeps the article unpublished until that date (rebuild needed).
 
+## Legal entity
+
+Operator: **E2Technologies OÜ** (official register name: E2TECHNOLOGIES OÜ).
+
+- Registry code: 17321777
+- Address: Lõõtsa tn 5, Lasnamäe linnaosa, 11415 Tallinn (Harju maakond)
+- VAT (KMKR): the company is **not liable to VAT** (no KMKR number) according to the e-Business Register as of 28/11/2026.
+- Public contact on the site: `info@0gbaltics.com` (no phone number is published on the site).
+- Source: [e-Äriregister](https://ariregister.rik.ee/eng/company/17321777)
+
 ## TODO / unknown facts (before launch)
 
-- Estonian legal entity: the footer, the about/contact pages and the privacy policy currently use **0g Baltics UAB** (Lithuania: Reg. Nr. 305206975, PVM LT100012567112, A. Goštauto g. 8-358, Vilnius) – same details as tektelic.lt. Replace in `_config.yml` if an Estonian entity / registration (e.g. e-Business Register number, KMKR) is to be shown.
-- Estonian phone number / local address: none known – only `info@0gbaltics.com` is shown. Add to `_config.yml` + footer/contact if one exists.
-- Privacy policy (`/privaatsuspoliitika/`): drafted for a site with **no form, no cookies, no analytics** (mailto only). Needs legal review before launch; update it if a form, analytics or newsletter is added.
+- Privacy policy (`/privaatsuspoliitika/`): drafted for a site with **no form, no cookies, no analytics** (mailto only), with E2Technologies OÜ as controller. Needs legal review before launch; update it if a form, analytics or newsletter is added, or if the company becomes VAT-registered.
 - Product and solution copy is adapted from tektelic.lv / tektelic.lt (Estonian translation); no references, client names, prices or certifications were added. Have a native speaker proofread before launch.
 - No contact form backend (no paid service): contact is `mailto:`.
 - Blog articles are Estonian translations of the 6 LV articles (same dates and images).

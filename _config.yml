@@ -15,11 +15,10 @@ baseurl: ''
 main_site: https://tektelic.ee
 contact_url: /kontakt/
 privacy_url: /privaatsuspoliitika/
-legal_entity: 0g Baltics UAB
+legal_entity: E2Technologies OÜ
 legal_lines:
-- Reg. Nr. 305206975
-- PVM LT100012567112
-- A. Goštauto g. 8-358, LT-01108 Vilnius, Leedu
+- Registrikood 17321777
+- Lõõtsa tn 5, Lasnamäe linnaosa, 11415 Tallinn
 contact_email: info@0gbaltics.com
 og_image: /assets/img/og-default.png
 nav:
