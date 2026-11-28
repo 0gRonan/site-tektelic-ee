@@ -41,6 +41,6 @@ Alustage objekti kaardist ja kaetusnõuetest, seejärel hinnake seadmete arvu ja
 
 ## Seotud sisu
 
-- Toode: [KONA Micro Gen 2](/tooted/#kona-micro) – siseruumide LoRaWAN-lüüs Etherneti, kahe SIM-kaardiga mobiilse ühenduse ja varuakuga.
-- Toode: [KONA Macro](/tooted/#kona-macro) – IP67 korpusega LoRaWAN-lüüs ulatuslikele andurivõrkudele.
+- Toode: [KONA Micro Gen 2](/tooted/kona-micro/) – siseruumide LoRaWAN-lüüs Etherneti, kahe SIM-kaardiga mobiilse ühenduse ja varuakuga.
+- Toode: [KONA Macro](/tooted/kona-macro/) – IP67 korpusega LoRaWAN-lüüs ulatuslikele andurivõrkudele.
 - Lahendus: [Privaatne LoRaWAN-võrk](/lahendused/#privaatne-lorawan) – looge oma LoRaWAN-võrk KONA lüüsidega.

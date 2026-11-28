@@ -35,5 +35,5 @@ Veelekkesond või lekkenöör ei ole iseenesest terviklik lahendus – vaja on L
 
 ## Seotud sisu
 
-- Toode: [COMFORT v2](/tooted/#comfort) – keskkonnaseire andur temperatuuri, niiskuse, valgustatuse ja lekete jälgimiseks.
+- Toode: [COMFORT v2](/tooted/comfort/) – keskkonnaseire andur temperatuuri, niiskuse, valgustatuse ja lekete jälgimiseks.
 - Lahendus: [Veelekete tuvastamine](/lahendused/#veelekked) – veelekete varajane avastamine serveriruumides, keldrites ja tehnoruumides.

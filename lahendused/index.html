@@ -18,7 +18,7 @@ description: CO₂ ja õhukvaliteet, ruumide täituvus, veelekked, külmaahela s
     {%- if s.more %}<p>{{ s.more }}</p>{% endif %}
     {%- if s.products.size > 0 %}
     <p class="tags"><strong>Seotud tooted:</strong>
-    {%- for slug in s.products %}{% for cat in site.data.products %}{% for it in cat.items %}{% if it.slug == slug %} <a href="{{ '/tooted/' | relative_url }}#{{ slug }}">{{ it.name }}</a>{% endif %}{% endfor %}{% endfor %}{% unless forloop.last %},{% endunless %}{% endfor %}</p>
+    {%- for slug in s.products %}{% for cat in site.data.products %}{% for it in cat.items %}{% if it.slug == slug %} <a href="{{ '/tooted/' | append: slug | append: '/' | relative_url }}">{{ it.name }}</a>{% endif %}{% endfor %}{% endfor %}{% unless forloop.last %},{% endunless %}{% endfor %}</p>
     {%- endif %}
     {%- if s.articles.size > 0 %}
     <p class="tags"><strong>Seotud artiklid:</strong>

@@ -1,0 +1,99 @@
+---
+layout: default
+---
+{%- assign pid = page.product -%}
+{%- for cat in site.data.products %}{% for it in cat.items %}{% if it.slug == pid %}{% assign item = it %}{% assign category = cat %}{% endif %}{% endfor %}{% endfor %}
+{%- assign ps = site.data.product_specs[pid] -%}
+{%- assign img = '/assets/img/products/' | append: pid | append: '.webp' | relative_url -%}
+<nav class="breadcrumb" aria-label="Leivapuru">
+  <ol>
+    <li><a href="{{ '/' | relative_url }}">Avaleht</a></li>
+    <li><a href="{{ '/tooted/' | relative_url }}">Tooted</a></li>
+    <li><a href="{{ '/tooted/' | relative_url }}#{{ category.id }}">{{ category.title }}</a></li>
+    <li aria-current="page">{{ item.name }}</li>
+  </ol>
+</nav>
+<article class="product-page">
+  <div class="product-hero">
+    <div class="product-media"><img src="{{ img }}" alt="{{ item.name }}" width="600" height="600"></div>
+    <div class="product-summary">
+      <p class="eyebrow">{{ category.title }}</p>
+      <h1>{{ item.name }}</h1>
+      <p class="lead">{{ item.desc }}</p>
+      <p class="actions">
+        <a class="btn btn-lg btn-ds" href="{{ ps.datasheets[0].url }}" target="_blank" rel="noopener">Andmeleht (PDF)</a>
+        <a class="btn-ghost" href="{{ site.contact_url | relative_url }}#contact-form">{{ site.t.cta_button }}</a>
+      </p>
+      <p class="muted small">Tootja ametlik andmeleht (Datasheet, PDF, inglise keeles) – avaneb tektelic.com lehel.</p>
+    </div>
+  </div>
+
+  <section class="block" id="specs">
+    <h2>Tehnilised andmed</h2>
+    {%- if ps.note %}<p class="muted">{{ ps.note }}</p>{% endif %}
+    <table class="spec-table">
+      {%- for g in ps.groups %}
+      <tbody>
+        <tr class="spec-group"><th colspan="2" scope="colgroup">{{ g.title }}</th></tr>
+        {%- for r in g.rows %}
+        <tr><th scope="row">{{ r.k }}</th><td>{{ r.v | escape | newline_to_br }}</td></tr>
+        {%- endfor %}
+      </tbody>
+      {%- endfor %}
+    </table>
+    <p class="muted small">Andmed on võetud TEKTELICi ametlikelt andmelehtedelt (inglise keeles). Tehnilised andmed võivad muutuda – kehtiv versioon on tootja andmelehel; piirkondlik mudel ja konfiguratsioon täpsustatakse projekti alguses.</p>
+  </section>
+
+  <section class="block ds-box" id="datasheet">
+    <h2>Andmeleht ja ametlikud materjalid</h2>
+    <ul class="ds-list">
+      {%- for d in ps.datasheets %}
+      <li><a class="btn btn-ds" href="{{ d.url }}" target="_blank" rel="noopener">Andmeleht (PDF)</a>{% if d.label != '' %} <span>{{ d.label }}</span>{% else %} <span>{{ item.name }} – andmeleht (PDF, inglise keeles)</span>{% endif %}</li>
+      {%- endfor %}
+      <li><a class="btn-ghost" href="{{ ps.official }}" target="_blank" rel="noopener">TEKTELICi ametlik tootelehekülg →</a></li>
+    </ul>
+  </section>
+
+  {%- assign has_sol = false -%}
+  {%- capture sol_html -%}
+  {%- for s in site.data.solutions %}{% if s.products contains pid %}
+    <li><a href="{{ '/lahendused/' | relative_url }}#{{ s.id }}">{{ s.title }}</a></li>
+  {%- endif %}{% endfor %}
+  {%- endcapture -%}
+  {%- capture art_html -%}
+  {%- for s in site.data.solutions %}{% if s.products contains pid %}{% for slug in s.articles %}{% for post in site.posts %}{% if post.slug == slug %}
+    <li><a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>
+  {%- endif %}{% endfor %}{% endfor %}{% endif %}{% endfor %}
+  {%- endcapture -%}
+  {%- if sol_html contains '<li>' %}
+  <section class="block">
+    <h2>Seotud lahendused</h2>
+    <ul class="link-list">{{ sol_html }}</ul>
+  </section>
+  {%- endif %}
+  {%- if art_html contains '<li>' %}
+  <section class="block">
+    <h2>Seotud artiklid</h2>
+    <ul class="link-list">{{ art_html }}</ul>
+  </section>
+  {%- endif %}
+
+  <section class="block">
+    <h2>Seotud tooted</h2>
+    <div class="grid grid-4">
+    {%- for slug in ps.related %}{% for cat in site.data.products %}{% for it in cat.items %}{% if it.slug == slug %}
+      <a class="card card-link product" href="{{ '/tooted/' | append: it.slug | append: '/' | relative_url }}">
+        <img src="{{ '/assets/img/products/' | append: it.slug | append: '.webp' | relative_url }}" alt="{{ it.name }}" loading="lazy" width="300" height="300">
+        <h3>{{ it.name }}</h3>
+        <p>{{ it.desc }}</p>
+      </a>
+    {%- endif %}{% endfor %}{% endfor %}{% endfor %}
+    </div>
+  </section>
+
+  <section class="cta cta-band">
+    <h2>Soovite pakkumist toote {{ item.name }} kohta?</h2>
+    <p>Kirjeldage objekti ja eesmärki – aitame valida sobiva konfiguratsiooni ning koostame pakkumise.</p>
+    <a class="btn btn-lg" href="{{ site.contact_url | relative_url }}#contact-form">{{ site.t.cta_button }}</a>
+  </section>
+</article>

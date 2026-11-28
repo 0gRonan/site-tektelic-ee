@@ -53,3 +53,11 @@ Operator: **E2Technologies OÜ** (official register name: E2TECHNOLOGIES OÜ).
 ## DNS
 
 `A` (apex) → 185.199.108.153, .109.153, .110.153, .111.153; `AAAA` → 2606:50c0:8000::153, 8001::153, 8002::153, 8003::153 (optional); `CNAME www` → `0gronan.github.io`. The `CNAME` file holds the custom domain; do not delete it.
+
+## Product pages (fiche produit)
+
+- One page per product: `/tooted/<slug>/` (layout `_layouts/product.html`, data `_data/product_specs.yml`). Cards on `/tooted/`, the home page, the solutions page and the blog 'Toode:' links point to them.
+- Specs, datasheet and official page URLs come ONLY from tektelic.com (official product pages + datasheet PDFs, checked 28/11/2026). The datasheets are **linked, not rehosted** (all return 200 `application/pdf`). Unverifiable specs are omitted.
+- Regenerate with `/workspace/blogs/.venv/bin/python /workspace/blogs/product_pages_src/gen_product_pages.py` (writes the overlays), then `build_site_ee.py`. `check_site.py` validates cards, pages, datasheets, anchors and links (local build or live).
+- JSON-LD `Product` (no price/rating) + `BreadcrumbList`; product URLs are in `sitemap.xml`; `launched: false` still applies (noindex).
+- Estonian copy for labels/units needs native proofreading before launch.

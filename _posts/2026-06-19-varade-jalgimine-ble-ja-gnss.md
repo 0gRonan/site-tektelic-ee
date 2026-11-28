@@ -37,7 +37,7 @@ Jälgijad annavad asukohaandmeid, kuid kaardi, geopiirde (tsoonide) hoiatused ja
 
 ## Seotud sisu
 
-- Toode: [STORK](/tooted/#stork) – LoRaWAN-i varade jälgija GNSS-i, BLE ja Wi-Fi skaneerimisega siseruumides ja õues.
-- Toode: [ORCA](/tooted/#orca) – LoRaWAN-i GPS-jälgija konteinerite, transpordi ja tööstusseadmete asukoha seireks.
-- Toode: [SPARROW](/tooted/#sparrow) – ühendab LoRaWAN-i ja BLE varade asukoha seireks siseruumides.
+- Toode: [STORK](/tooted/stork/) – LoRaWAN-i varade jälgija GNSS-i, BLE ja Wi-Fi skaneerimisega siseruumides ja õues.
+- Toode: [ORCA](/tooted/orca/) – LoRaWAN-i GPS-jälgija konteinerite, transpordi ja tööstusseadmete asukoha seireks.
+- Toode: [SPARROW](/tooted/sparrow/) – ühendab LoRaWAN-i ja BLE varade asukoha seireks siseruumides.
 - Lahendus: [Varade jälgimine](/lahendused/#varade-jalgimine) – seadmete, tööriistade ja käru asukoha ning oleku jälgimine siseruumides ja õues.

@@ -35,7 +35,7 @@ BREEZE sobib hästi klassiruumidele ja kontoritele, kus on oluline õhukvaliteet
 
 ## Seotud sisu
 
-- Toode: [BREEZE-V](/tooted/#breeze-v) – siseruumide CO₂- ja keskkonnaparameetrite andur PIR-kohaloleku tuvastusega.
-- Toode: [BREEZE](/tooted/#breeze) – siseruumide CO₂-andur temperatuuri, niiskuse, valgustatuse ja õhurõhu seireks.
+- Toode: [BREEZE-V](/tooted/breeze-v/) – siseruumide CO₂- ja keskkonnaparameetrite andur PIR-kohaloleku tuvastusega.
+- Toode: [BREEZE](/tooted/breeze/) – siseruumide CO₂-andur temperatuuri, niiskuse, valgustatuse ja õhurõhu seireks.
 - Lahendus: [Ruumide täituvuse seire](/lahendused/#ruumide-taituvus) – reaalajas andmed ruumide ja töökohtade kasutuse kohta.
 - Lahendus: [CO₂ ja siseõhu kvaliteedi seire](/lahendused/#co2-seire) – jälgige CO₂-sisaldust, temperatuuri ja õhuniiskust kontorites ja õpperuumides.

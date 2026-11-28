@@ -35,5 +35,5 @@ Madalate temperatuuride täpseks mõõtmiseks on vaja sobivat välist sondi ning
 
 ## Seotud sisu
 
-- Toode: [TUNDRA](/tooted/#tundra) – LoRaWAN-i temperatuuri- ja niiskusandur külmaruumidele, külmikutele ja sügavkülmikutele valikulise välissondiga.
+- Toode: [TUNDRA](/tooted/tundra/) – LoRaWAN-i temperatuuri- ja niiskusandur külmaruumidele, külmikutele ja sügavkülmikutele valikulise välissondiga.
 - Lahendus: [Külmaahela seire](/lahendused/#kulmaahel) – pidev temperatuuri jälgimine külmikutes, sügavkülmikutes ja külmaahelas automaatse dokumenteerimise ja hoiatustega.
