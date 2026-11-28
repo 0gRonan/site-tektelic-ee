@@ -14,7 +14,7 @@ Same approach as the blogs `blog-tektelic-lv` / `blog-tektelic-lt`; built from t
 | `/blogi/` | `blogi/index.html` – blog index |
 | `/blogi/<slug>/` | `_posts/YYYY-MM-DD-<slug>.md` |
 | `/meist/` | about |
-| `/kontakt/` | contact (mailto, no form backend) |
+| `/kontakt/` | contact (form → Supabase, mailto fallback) |
 | `/privaatsuspoliitika/` | privacy policy (draft, see TODO) |
 | `/sitemap.xml`, `/feed.xml`, `/robots.txt`, `/404.html` | generated |
 
@@ -45,9 +45,9 @@ Operator: **E2Technologies OÜ** (official register name: E2TECHNOLOGIES OÜ).
 
 ## TODO / unknown facts (before launch)
 
-- Privacy policy (`/privaatsuspoliitika/`): covers the contact form and mailto fallback, with E2Technologies OÜ as controller. **Needs legal review before launch.** Update it if a live form endpoint, analytics or newsletter is added, or if the company becomes VAT-registered.
+- Privacy policy (`/privaatsuspoliitika/`): covers the contact form (stored in Supabase) and mailto fallback, with E2Technologies OÜ as controller. **Needs legal review before launch.** Update it if a live form endpoint, analytics or newsletter is added, or if the company becomes VAT-registered.
 - Product and solution copy is adapted from tektelic.lv / tektelic.lt (Estonian translation); no references, client names, prices or certifications were added. Have a native speaker proofread before launch.
-- Contact form: UI is live on `/kontakt/` and the home contact block. `_config.yml` → `contact_form_endpoint` is empty, so submit opens a prefilled `mailto:` to `info@0gbaltics.com`. Do not put secrets in this public repo; the endpoint URL would be public. Wire a backend only after Chairman approval.
+- Contact form: posts JSON to Supabase PostgREST (`contact_form_endpoint` = Eric-OS `public.web_form_leads`, insert-only for role `anon` via RLS + column grants; no SELECT). `supabase_anon_key` in `_config.yml` is the PUBLIC publishable key (safe to publish). NEVER put the service_role key here. On any failure the UI offers a prefilled mailto to `info@0gbaltics.com`. Honeypot skips the insert. Table is separate from the `crm_*` tables (ADD_ONLY); promoting leads to the CRM is a manual/approved step. Notifications: none yet.
 - Blog articles are Estonian translations of the 6 LV articles (same dates and images).
 
 ## DNS

@@ -3,6 +3,7 @@
   <p class="form-status form-status-err" hidden role="alert"></p>
 <form class="contact-form" id="contact-form" novalidate
       data-endpoint="{{ site.contact_form_endpoint }}"
+      data-anon-key="{{ site.supabase_anon_key }}"
       data-email="{{ site.contact_email }}"
       action="mailto:{{ site.contact_email }}"
       method="post" enctype="text/plain">

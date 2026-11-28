@@ -11,7 +11,8 @@
     success: "Aitäh! Teie päring on vastu võetud. Võtame teiega peagi ühendust.",
     mailto: "Avasime teie e-kirja programmi. Saatke kiri ära, et päring meieni jõuaks. Kui aken ei avanenud, kirjutage aadressil ",
     error: "Kahjuks ei õnnestunud päringut saata. Palun proovige uuesti või kirjutage aadressil ",
-    sending: "Saadan…"
+    sending: "Saadan…",
+    mailLink: "Saada e-kirjana"
   };
 
   var labels = {
@@ -152,16 +153,56 @@
     return lines.join("\r\n");
   }
 
-  function toFormData(p) {
-    var fd = new FormData();
-    Object.keys(p).forEach(function (k) {
-      var v = p[k];
-      if (Array.isArray(v)) v.forEach(function (item) { fd.append(k, item); });
-      else if (typeof v === "boolean") fd.append(k, v ? "yes" : "no");
-      else fd.append(k, v);
-    });
-    return fd;
+  function utm(name) {
+    try { return new URLSearchParams(window.location.search).get(name) || null; } catch (e) { return null; }
   }
+
+  function dbRow(p) {
+    function nn(v) { v = (v == null ? "" : String(v)).trim(); return v ? v : null; }
+    return {
+      submission_id: submissionId,
+      site: "tektelic.ee",
+      lang: "et",
+      full_name: p.full_name,
+      company: p.company,
+      email: p.email,
+      phone: nn(p.phone),
+      prospect_type: nn(p.prospect_type),
+      interest: p.interest,
+      message: nn(p.message) && p.message.slice(0, 5000),
+      quantity_range: nn(p.quantity_range),
+      timeline: nn(p.timeline),
+      privacy_consent: p.privacy_consent === true,
+      marketing_consent: p.marketing_consent === true,
+      page_url: nn(p.page_url) && p.page_url.slice(0, 2000),
+      referrer_url: nn(p.referrer_url) && p.referrer_url.slice(0, 2000),
+      utm_source: utm("utm_source"),
+      utm_medium: utm("utm_medium"),
+      utm_campaign: utm("utm_campaign"),
+      user_agent: (navigator.userAgent || "").slice(0, 500) || null
+    };
+  }
+
+  function mailtoFallback(p, emailTo, prefix) {
+    var href = "mailto:" + encodeURIComponent(emailTo)
+      + "?subject=" + encodeURIComponent("Pakkumispäring (tektelic.ee)")
+      + "&body=" + encodeURIComponent(mailtoBody(p));
+    showErr((prefix || "") + MSG.error + emailTo + ".");
+    var a = document.createElement("a");
+    a.href = href;
+    a.textContent = MSG.mailLink;
+    errBox.appendChild(document.createTextNode(" "));
+    errBox.appendChild(a);
+  }
+
+  function uuid() {
+    if (window.crypto && crypto.randomUUID) return crypto.randomUUID();
+    var b = new Uint8Array(16); crypto.getRandomValues(b);
+    b[6] = (b[6] & 15) | 64; b[8] = (b[8] & 63) | 128;
+    var h = Array.prototype.map.call(b, function (x) { return ("0" + x.toString(16)).slice(-2); }).join("");
+    return h.slice(0,8)+"-"+h.slice(8,12)+"-"+h.slice(12,16)+"-"+h.slice(16,20)+"-"+h.slice(20);
+  }
+  var submissionId = uuid();
 
   form.addEventListener("submit", function (ev) {
     ev.preventDefault();
@@ -191,16 +232,27 @@
     }
 
     if (submitBtn) { submitBtn.disabled = true; submitBtn.textContent = MSG.sending; }
+    var anonKey = (form.dataset.anonKey || "").trim();
+    var headers = {
+      "Content-Type": "application/json",
+      Prefer: "return=minimal"
+    };
+    if (anonKey) {
+      headers.apikey = anonKey;
+      // Legacy JWT keys also go in Authorization; new sb_publishable_ keys use apikey only.
+      if (anonKey.indexOf("sb_") !== 0) headers.Authorization = "Bearer " + anonKey;
+    }
     fetch(endpoint, {
       method: "POST",
-      headers: { Accept: "application/json" },
-      body: toFormData(p)
+      headers: headers,
+      body: JSON.stringify(dbRow(p))
     }).then(function (res) {
-      if (!res.ok) throw new Error("HTTP " + res.status);
+      // 409 = same submission_id already stored (double click): treat as success.
+      if (!res.ok && res.status !== 409) throw new Error("HTTP " + res.status);
       form.hidden = true;
       showOk(MSG.success);
     }).catch(function () {
-      showErr(MSG.error + emailTo + ".");
+      mailtoFallback(p, emailTo);
     }).finally(function () {
       if (submitBtn) { submitBtn.disabled = false; submitBtn.textContent = defaultSubmit; }
     });
