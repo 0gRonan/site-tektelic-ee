@@ -31,7 +31,6 @@ Veelekkesond või lekkenöör ei ole iseenesest terviklik lahendus – vaja on L
 ## Allikad
 
 - [COMFORT v2 (Base Smart Room Sensor)](https://tektelic.com/products/sensors/comfort-v2-base-smart-room-sensor/)
-- [COMFORT v2 kasutusjuhend (inglise keeles)](https://tektelic.com/wp-content/uploads/TEKTELIC_COMFORT_v2_UG_v3.1.pdf)
 
 ## Seotud sisu
 

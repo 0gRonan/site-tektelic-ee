@@ -30,10 +30,10 @@ Jälgijad annavad asukohaandmeid, kuid kaardi, geopiirde (tsoonide) hoiatused ja
 
 ## Allikad
 
-- [Varade jälgimise lahendused](https://tektelic.com/wp-content/uploads/TEKTELIC_Asset-Tracking_Solutions_Spec-Sheet.pdf)
-- [SPARROW](https://tektelic.com/wp-content/uploads/TEKTLIC-SPARROW-Spec-Sheet-_Apr-26.pdf)
-- [STORK](https://tektelic.com/wp-content/uploads/TEKTELIC-STORK-Spec-Sheet_May-26.pdf)
-- [ORCA](https://tektelic.com/wp-content/uploads/TEKTELIC-ORCA-Spec-Sheet_Apr-26.pdf)
+- [Varade jälgimise lahendus (TEKTELIC)](https://tektelic.com/products/solutions/asset-tracking-solution/)
+- [SPARROW (TEKTELICi ametlik tootelehekülg)](https://tektelic.com/products/sensors/sparrow-enterprise-asset-tracker/)
+- [STORK (TEKTELICi ametlik tootelehekülg)](https://tektelic.com/products/sensors/stork-asset-tracker/)
+- [ORCA (TEKTELICi ametlik tootelehekülg)](https://tektelic.com/products/sensors/orca-industrial-gps-asset-tracker/)
 
 ## Seotud sisu
 

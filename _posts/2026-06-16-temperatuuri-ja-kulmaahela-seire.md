@@ -30,8 +30,7 @@ Madalate temperatuuride täpseks mõõtmiseks on vaja sobivat välist sondi ning
 
 ## Allikad
 
-- [TUNDRA andmeleht](https://tektelic.com/wp-content/uploads/TEKTELIC-TUNDRA-Spec-Sheet_May-26.pdf)
-- [TUNDRA külmaahela väline sond](https://tektelic.com/wp-content/uploads/TUNDRA-Cold-Chain-Monitoring-External-Probe.pdf)
+- [TUNDRA (TEKTELICi ametlik tootelehekülg)](https://tektelic.com/products/sensors/tundra-iot-cold-chain-monitoring-sensor/)
 
 ## Seotud sisu
 
