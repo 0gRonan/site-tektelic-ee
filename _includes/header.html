@@ -1,0 +1,22 @@
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="{{ '/' | relative_url }}" aria-label="TEKTELIC Eesti – avaleht">
+      <img src="{{ '/assets/img/logo.webp' | relative_url }}" alt="TEKTELIC" width="311" height="85">
+    </a>
+    <nav class="main-nav" aria-label="Peamenüü">
+      {%- for item in site.nav %}
+      <a href="{{ item.url | relative_url }}"{% if page.url contains item.url %} aria-current="page"{% endif %}>{{ item.label }}</a>
+      {%- endfor %}
+    </nav>
+    <a class="btn header-cta" href="{{ site.contact_url | relative_url }}">{{ site.t.cta_button }}</a>
+    <details class="mobile-nav">
+      <summary aria-label="Menüü"><span></span></summary>
+      <nav aria-label="Mobiilimenüü">
+        {%- for item in site.nav %}
+        <a href="{{ item.url | relative_url }}">{{ item.label }}</a>
+        {%- endfor %}
+        <a href="{{ site.contact_url | relative_url }}">{{ site.t.cta_button }}</a>
+      </nav>
+    </details>
+  </div>
+</header>

@@ -1,0 +1,35 @@
+---
+layout: default
+permalink: /lahendused/
+title: Lahendused – IoT ja LoRaWAN hoonetele, ruumidele ja varadele
+description: CO₂ ja õhukvaliteet, ruumide täituvus, veelekked, külmaahela seire, varade jälgimine, BMS-i integreerimine ja privaatne LoRaWAN-võrk TEKTELIC seadmetega.
+---
+<h1>Meie lahendused</h1>
+<p class="lead">TEKTELIC LoRaWAN-andurid ja -lüüsid erinevateks seire- ja jälgimisülesanneteks. Konkreetse serveri, rakenduse ja ühendused valitakse projekteerimisel.</p>
+<nav class="chips" aria-label="Lahendused">
+{%- for s in site.data.solutions %}<a href="#{{ s.id }}">{{ s.title }}</a>{% endfor %}
+</nav>
+{%- for s in site.data.solutions %}
+<section class="solution" id="{{ s.id }}">
+  <img src="{{ '/assets/img/solutions/' | append: s.img | relative_url }}" alt="{{ s.alt }}" loading="lazy" width="600" height="400">
+  <div>
+    <h2>{{ s.title }}</h2>
+    <p>{{ s.desc }}</p>
+    {%- if s.more %}<p>{{ s.more }}</p>{% endif %}
+    {%- if s.products.size > 0 %}
+    <p class="tags"><strong>Seotud tooted:</strong>
+    {%- for slug in s.products %}{% for cat in site.data.products %}{% for it in cat.items %}{% if it.slug == slug %} <a href="{{ '/tooted/' | relative_url }}#{{ slug }}">{{ it.name }}</a>{% endif %}{% endfor %}{% endfor %}{% unless forloop.last %},{% endunless %}{% endfor %}</p>
+    {%- endif %}
+    {%- if s.articles.size > 0 %}
+    <p class="tags"><strong>Seotud artiklid:</strong>
+    {%- for slug in s.articles %}{% for post in site.posts %}{% if post.slug == slug %} <a href="{{ post.url | relative_url }}">{{ post.title }}</a>{% endif %}{% endfor %}{% unless forloop.last %};{% endunless %}{% endfor %}</p>
+    {%- endif %}
+    <p><a class="btn" href="mailto:{{ site.contact_email }}?subject={{ 'Konsultatsioon: ' | append: s.title | uri_escape }}">Küsi konsultatsiooni</a></p>
+  </div>
+</section>
+{%- endfor %}
+<section class="cta cta-band">
+  <h2>Huvitab mõni neist lahendustest?</h2>
+  <p>Kirjutage meile – hindame koos teie olukorda ja soovitame sobivaima lähenemise.</p>
+  <a class="btn btn-lg" href="{{ '/kontakt/' | relative_url }}">{{ site.t.cta_button }}</a>
+</section>

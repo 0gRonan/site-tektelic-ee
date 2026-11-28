@@ -1,0 +1,39 @@
+# Tootekataloog (kategooria -> tooted). Kirjeldused on kohandatud tektelic.lv / tektelic.lt lehtedelt.
+- id: luusid
+  title: LoRaWAN-lüüsid
+  lead: KONA-seeria lüüsid andmete edastamiseks andurite ja võrguserveri vahel – siseruumidesse, välitingimustesse ja ohtlikesse tsoonidesse.
+  items:
+  - {slug: kona-micro, name: "KONA Micro Gen 2", desc: "Siseruumide LoRaWAN-lüüs Etherneti, kahe SIM-kaardiga mobiilse ühenduse ja varuakuga."}
+  - {slug: kona-enterprise, name: "KONA Enterprise", desc: "Välitingimuste LoRaWAN-lüüs Etherneti ja mobiilse andmesidega, integreeritud antennide ja PoE-toitega."}
+  - {slug: kona-macro, name: "KONA Macro", desc: "IP67 korpusega LoRaWAN-lüüs Etherneti ja mobiilse ühendusega ulatuslikele andurivõrkudele."}
+  - {slug: kona-macro-ex, name: "KONA Macro Ex", desc: "Tööstuslikele paigaldustele mõeldud LoRaWAN-lüüs tootja deklareeritud ATEX Zone 1 kaitsega."}
+  - {slug: kona-mega, name: "KONA Mega", desc: "EU868 lüüs mitme antenni vastuvõtuga ja IP67 korpusega tihedatele LoRaWAN-andurivõrkudele."}
+  - {slug: kona-mega-ex, name: "KONA Mega Ex", desc: "EU868 lüüs IP67 korpusega ning tootja deklareeritud ATEX/IECEx Zone 2 ja 22 kaitsega."}
+- id: andurid
+  title: Keskkonna- ja kohaloleku andurid
+  lead: Andurid õhukvaliteedi, temperatuuri, niiskuse, lekete, mulla ja ruumikasutuse seireks.
+  items:
+  - {slug: breeze, name: "BREEZE", desc: "Siseruumide CO₂-andur temperatuuri, niiskuse, valgustatuse ja õhurõhu seireks."}
+  - {slug: breeze-v, name: "BREEZE-V", desc: "Siseruumide CO₂- ja keskkonnaparameetrite andur PIR-kohaloleku tuvastusega."}
+  - {slug: comfort, name: "COMFORT v2", desc: "Keskkonnaseire andur temperatuuri, niiskuse, valgustatuse ja lekete jälgimiseks."}
+  - {slug: tundra, name: "TUNDRA", desc: "LoRaWAN-i temperatuuri- ja niiskusandur külmaruumidele, külmikutele ja sügavkülmikutele valikulise välissondiga."}
+  - {slug: vivid-v2, name: "VIVID v2", desc: "LoRaWAN-andur termilise kohaloleku tuvastusega töökohtades ning temperatuuri-, niiskus- ja valgusmõõtmistega."}
+  - {slug: vivid-v3, name: "VIVID v3", desc: "LoRaWAN-andur ruumide kohaloleku ja liikumise tuvastamiseks PIR-i ning temperatuuri-, niiskus- ja valgusmõõtmistega."}
+  - {slug: kiwi, name: "KIWI", desc: "LoRaWAN-andur mullavee pinge, mullatemperatuuri ja ümbritseva keskkonna seireks."}
+- id: jalgimine
+  title: Varade ja personali jälgimine
+  lead: Jälgijad ja märgised asukoha seireks siseruumides ja õues, sh personali ohutuse lahendused.
+  items:
+  - {slug: sparrow, name: "SPARROW", desc: "Ühendab LoRaWAN-i ja BLE varade asukoha seireks siseruumides; töötab jälgija või majakana."}
+  - {slug: stork, name: "STORK", desc: "LoRaWAN-i varade jälgija GNSS-i, BLE ja Wi-Fi skaneerimisega siseruumides ja õues."}
+  - {slug: orca, name: "ORCA", desc: "LoRaWAN-i GPS-jälgija konteinerite, transpordi ja tööstusseadmete asukoha seireks."}
+  - {slug: chickadee, name: "CHICKADEE", desc: "LoRaWAN-i märgis personali ja varade jälgimiseks GNSS-i, BLE ja Wi-Fi skaneerimisega."}
+  - {slug: robin, name: "ROBIN", desc: "LoRaWAN- ja BLE-seade häirenupu, liikumistuvastuse ja kohandatava asukohateatamisega."}
+  - {slug: seal, name: "SEAL", desc: "LoRaWAN-i GPS-jälgija BLE, SOS-nupu ja kukkumistuvastusega personali seireks."}
+  - {slug: seal-ex, name: "SEAL Ex", desc: "Kantav LoRaWAN-i GPS-jälgija SOS-nupu ja tootja deklareeritud ATEX Zone 1 kaitsega."}
+- id: ekraanid
+  title: E-Ink ekraanid
+  lead: Energiasäästlikud puuteekraanid teadete ja ruumide broneerimise jaoks.
+  items:
+  - {slug: memo, name: "MEMO", desc: "LoRaWAN E-Ink puuteekraan kohandatud teadete, juhiste ja info kuvamiseks ruumides."}
+  - {slug: tempo, name: "TEMPO", desc: "LoRaWAN E-Ink puuteekraan koosolekuruumide broneerimiseks, saadavuse kuvamiseks ja ruumikasutuse seireks."}

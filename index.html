@@ -1,0 +1,91 @@
+---
+layout: default
+title: LoRaWAN-andurid ja -lüüsid Eestis | TEKTELIC Eesti
+description: TEKTELIC tööstusliku klassi LoRaWAN-andurid ja -lüüsid hoonete, ruumide ja keskkonna juhtmevabaks seireks. 0g Baltics – ametlik TEKTELIC levitaja Baltikumis.
+---
+<section class="hero-home">
+  <div class="hero-text">
+    <h1>LoRaWAN-andurid, -lüüsid ja IoT-lahendused Eestis</h1>
+    <p class="lead">TEKTELIC tööstusliku klassi <a href="{{ '/tooted/' | relative_url }}">LoRaWAN-andurid ja -lüüsid</a> tagavad töökindla juhtmevaba seire hoonetele, ruumidele ja keskkonnale. 0g Baltics – ametlik TEKTELIC levitaja Baltikumis – aitab seadmeid valida, tarnida ja kasutusele võtta: <a href="{{ '/lahendused/' | relative_url }}">alates CO₂- ja õhukvaliteedi mõõtmisest kuni varade jälgimise ja BMS-i integreerimiseni</a>.</p>
+    <p class="actions"><a class="btn btn-lg" href="{{ '/kontakt/' | relative_url }}">{{ site.t.cta_button }}</a> <a class="btn-ghost" href="{{ '/tooted/' | relative_url }}">Vaata tooteid</a></p>
+  </div>
+  <div class="hero-img"><img src="{{ '/assets/img/hero-products.webp' | relative_url }}" alt="TEKTELIC LoRaWAN-lüüside ja -andurite tootevalik" width="900" height="682"></div>
+</section>
+
+<section class="block">
+  <p class="eyebrow">Miks TEKTELIC</p>
+  <h2>Tehnoloogia, mis on loodud ärivajadusteks</h2>
+  <div class="grid grid-4">
+    <div class="card"><h3>LoRaWAN-ühenduvus</h3><p>Andurite andmete juhtmevaba edastus LoRaWAN-võrgu kaudu.</p></div>
+    <div class="card"><h3>Lüüsid ja andurid</h3><p>Valige seadmed vastavalt ruumidele, mõõdetavatele parameetritele ja projekti arhitektuurile.</p></div>
+    <div class="card"><h3>Siseruumide seire</h3><p>CO₂, temperatuuri ja niiskuse jälgimine ülesandele sobivate anduritega.</p></div>
+    <div class="card"><h3>BMS-i integreerimise võimalused</h3><p>Andmete edastamiseks hoone juhtimissüsteemile tuleb hinnata protokolle, seadmete konfiguratsiooni ja integratsioonilahendust.</p></div>
+  </div>
+</section>
+
+<section class="block">
+  <p class="eyebrow">Lahendused</p>
+  <h2>Meie lahendused</h2>
+  <div class="grid grid-3">
+  {%- for s in site.data.solutions %}
+    <a class="card card-link" href="{{ '/lahendused/' | relative_url }}#{{ s.id }}">
+      <img src="{{ '/assets/img/solutions/' | append: s.img | relative_url }}" alt="{{ s.alt }}" loading="lazy" width="600" height="400">
+      <h3>{{ s.title }}</h3>
+      <p>{{ s.desc }}</p>
+      <span class="more">Loe lähemalt →</span>
+    </a>
+  {%- endfor %}
+  </div>
+</section>
+
+<section class="block">
+  <p class="eyebrow">Tooted</p>
+  <h2>Tootevalik</h2>
+  <p class="lead">KONA-lüüsid ja TEKTELIC andurid erinevateks kasutusjuhtudeks.</p>
+  <div class="grid grid-4">
+  {%- assign featured = "breeze,breeze-v,comfort,tundra,kona-micro,kona-macro,stork,tempo" | split: "," %}
+  {%- for cat in site.data.products %}{% for it in cat.items %}{% if featured contains it.slug %}
+    <a class="card card-link product" href="{{ '/tooted/' | relative_url }}#{{ it.slug }}">
+      <img src="{{ '/assets/img/products/' | append: it.slug | append: '.webp' | relative_url }}" alt="{{ it.name }}" loading="lazy" width="300" height="300">
+      <h3>{{ it.name }}</h3>
+      <p>{{ it.desc }}</p>
+    </a>
+  {%- endif %}{% endfor %}{% endfor %}
+  </div>
+  <p><a class="btn" href="{{ '/tooted/' | relative_url }}">Kõik tooted</a></p>
+</section>
+
+<section class="block">
+  <p class="eyebrow">{{ site.t.blog }}</p>
+  <h2>Uusimad artiklid</h2>
+  <ul class="posts">
+  {%- for post in site.posts limit: 3 %}
+    <li class="post-card">
+      {%- if post.image %}<a href="{{ post.url | relative_url }}" tabindex="-1" aria-hidden="true"><img src="{{ post.image | relative_url }}" alt="" loading="lazy"></a>{% endif %}
+      <div>
+        <p class="meta"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%d.%m.%Y' }}</time></p>
+        <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
+        <p>{{ post.description }}</p>
+        <a class="more" href="{{ post.url | relative_url }}">{{ site.t.read_more }} →</a>
+      </div>
+    </li>
+  {%- endfor %}
+  </ul>
+  <p><a class="more" href="{{ '/blogi/' | relative_url }}">Kõik artiklid →</a></p>
+</section>
+
+<section class="block about-strip">
+  <div>
+    <p class="eyebrow">Meist</p>
+    <h2>0g Baltics – ametlik TEKTELIC levitaja Baltikumis</h2>
+    <p>Esindame TEKTELIC LoRaWAN-lüüse ja -andureid Lätis, Leedus ja Eestis ning pakume kogu tootevalikut hoonete, ruumide ja keskkonna seireks. Aitame ettevõtetel võtta kasutusele töökindlaid ja kuluefektiivseid IoT-lahendusi – alates konsultatsioonist kuni teostuseni.</p>
+    <p><a class="more" href="{{ '/meist/' | relative_url }}">Rohkem meist →</a></p>
+  </div>
+</section>
+
+<section class="cta cta-band" id="kontakt">
+  <h2>Milline on teie projekti ülesanne?</h2>
+  <p>Rääkige meile objektist, mõõdetavatest parameetritest ja integratsioonivajadusest – aitame hinnata sobivat TEKTELIC lahendust.</p>
+  <a class="btn btn-lg" href="{{ '/kontakt/' | relative_url }}">{{ site.t.cta_button }}</a>
+  <a class="btn-ghost" href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a>
+</section>

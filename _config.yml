@@ -1,0 +1,61 @@
+# ---------------------------------------------------------------
+# LAUNCH SWITCH: keep `false` until Eric approves publication.
+# false -> <meta robots noindex,nofollow> everywhere + robots.txt Disallow: /
+# true  -> indexable, robots.txt allows crawling and points to sitemap.xml
+# ---------------------------------------------------------------
+launched: false
+
+title: TEKTELIC Eesti
+site_name: TEKTELIC Eesti
+description: TEKTELIC LoRaWAN-andurid ja -lüüsid hoonete, ruumide ja keskkonna juhtmevabaks seireks Eestis. Konsultatsioon, integratsioon ja tugi.
+lang: et
+locale: et_EE
+url: https://tektelic.ee
+baseurl: ''
+main_site: https://tektelic.ee
+contact_url: /kontakt/
+privacy_url: /privaatsuspoliitika/
+legal_entity: 0g Baltics UAB
+legal_lines:
+- Reg. Nr. 305206975
+- PVM LT100012567112
+- A. Goštauto g. 8-358, LT-01108 Vilnius, Leedu
+contact_email: info@0gbaltics.com
+og_image: /assets/img/og-default.png
+nav:
+- label: Tooted
+  url: /tooted/
+- label: Lahendused
+  url: /lahendused/
+- label: Blogi
+  url: /blogi/
+- label: Meist
+  url: /meist/
+- label: Kontakt
+  url: /kontakt/
+t:
+  blog: Blogi
+  skip: Liigu sisu juurde
+  back_to_blog: Tagasi blogisse
+  read_more: Loe edasi
+  empty_title: Peagi
+  empty_text: Siia ilmuvad peagi artiklid LoRaWAN-ist, asjade internetist ja juhtmevabast seirest.
+  cta_title: Plaanite IoT-projekti?
+  cta_text: Rääkige meile oma projektist – aitame valida sobivad LoRaWAN-lüüsid ja -andurid.
+  cta_button: Küsi pakkumist
+  footer_tagline: TEKTELIC LoRaWAN-lüüsid ja -andurid teie asjade interneti (IoT) projektile Eestis.
+  footer_links: Lingid
+  footer_operator: Operaator
+  privacy: Privaatsuspoliitika
+  copyright: TEKTELIC on tootja kaubamärk. Kõik õigused kaitstud.
+  not_found: Lehte ei leitud.
+permalink: /blogi/:title/
+timezone: Europe/Tallinn
+markdown: kramdown
+future: false
+exclude:
+- README.md
+- LICENSE
+- Gemfile
+- Gemfile.lock
+- node_modules
