@@ -1,0 +1,19 @@
+self_lang: et
+other_lang: fi
+counterpart_base: https://tektelic.fi
+product_prefix: /tuotteet/
+pages:
+  "/": /
+  "/tooted/": /tuotteet/
+  "/lahendused/": /ratkaisut/
+  "/blogi/": /blogi/
+  "/meist/": /meista/
+  "/kontakt/": /yhteystiedot/
+  "/privaatsuspoliitika/": /tietosuoja/
+posts:
+  kuidas-valida-lorawan-luus: /blogi/lorawan-yhdyskaytavan-valinta/
+  co2-seire-koolides-ja-kontorites: /blogi/co2-seuranta-kouluissa-ja-toimistoissa/
+  breeze-ja-breeze-v-erinevused: /blogi/breeze-ja-breeze-v-erot/
+  veelekete-tuvastamine-hoonetes: /blogi/vuotojen-havaitseminen-rakennuksissa/
+  temperatuuri-ja-kulmaahela-seire: /blogi/lampotilan-ja-kylmaketjun-seuranta/
+  varade-jalgimine-ble-ja-gnss: /blogi/omaisuuden-seuranta-ble-ja-gnss/
