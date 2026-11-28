@@ -141,3 +141,4 @@ body{font-variant-numeric:lining-nums}
 .form-status-err{border:1px solid #f0b4b0;background:#fdf2f1;color:#8a1f16}
 .hp{position:absolute;left:-9999px;top:auto;height:0;width:0;overflow:hidden}
 @media(max-width:760px){.form-row,.choices{grid-template-columns:1fr}}
+.contact-form .btn{width:auto;justify-self:start}
