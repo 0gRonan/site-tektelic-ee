@@ -2,7 +2,7 @@
 layout: post
 title: "LoRaWAN-lüüsi piksekaitse: sisseehitatud või lisatud"
 description: "Miks kaks välist lüüsi võivad mõlemad olla „pikse eest kaitstud“, ent tormis käituda erinevalt, ja mida enne ostu küsida."
-date: 2026-11-29 11:00:00 +0200
+date: 2026-11-29 09:00:00 +0200
 slug: valispaigalduse-lorawan-luusi-piksekaitse
 lang: et
 category: "Juhend"
