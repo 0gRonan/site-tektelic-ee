@@ -22,7 +22,7 @@ Sama loogika kehtib hoone piksekaitses: kui piksevarras on seotud omaette maandu
 
 Lisatud ehk „külge keeratud“ kaitse tähendab, et paljudel lüüsidel puudub seadme sees pikse- ja ESD-kaitse. Andmeleht soovitab osta eraldi liigpingepiirikud antennile, toitele ja mõnikord ka andmesidele ning maandada need kohapeal. Seda valitakse sageli madalama baashinna või paindlikkuse tõttu. Madala riskiga, varjatud või siseruumide paigaldistel võib see olla piisav.
 
-Sisseehitatud kaitse tähendab, et iga väline liides on kaitstud juba tehases ja kogu kaitse on seotud ühe ühise metallist maandustasandiga seadme sees. Kandesageduslike konstruktsioonide puhul on see tasand sageli sama šassii, mis toimib ka jahutusradiaatorina. Mõlemad variandid lubavad kirjutada andmelehele „kaitstud“, kuid pikaajaline käitumine välitingimustes erineb oluliselt.
+Sisseehitatud kaitse tähendab, et iga väline liides on kaitstud juba tehases ja kogu kaitse on seotud ühe ühise metallist maandustasandiga seadme sees. Operaatoriklassi konstruktsioonide puhul on see tasand sageli sama šassii, mis toimib ka jahutusradiaatorina. Mõlemad variandid lubavad kirjutada andmelehele „kaitstud“, kuid pikaajaline käitumine välitingimustes erineb oluliselt.
 
 Lisatud kaitse kogu kulu ilmneb alles objektil. Iga liidese jaoks tuleb kinnitada, juhtmestada ja maandada eraldi seade; iga lisatud piirik tähendab tavaliselt ka uut kaabliläbiviiku korpuses, millest aastatega võib niiskus sisse pääseda. Tulemus sõltub paigaldaja oskusest. Kui maandused on erineval pingel, võib lähedal olev löök tekitada maandussilmuse: vool liigub kaitse seadmetest mööda elektroonikani. Kaitse halvenemist (korrosioon, lõdvenenud ühendus) on hiljem raske märgata — sageli alles järgmise tormi ajal.
 
