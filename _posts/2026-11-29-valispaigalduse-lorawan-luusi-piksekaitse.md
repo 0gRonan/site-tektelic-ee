@@ -6,8 +6,15 @@ date: 2026-11-29 09:00:00 +0200
 slug: valispaigalduse-lorawan-luusi-piksekaitse
 lang: et
 category: "Juhend"
+image: /assets/img/posts/lorawan-gateway-lightning-protection.webp
+image_alt: "Välispaigalduse LoRaWAN-lüüs katusel, kus piksekaitse on oluline"
+image_source: https://tektelic.com/expertise/lorawan-gateway-lightning-and-esd-protection-built-in-vs-external/
+translations:
+  lt: https://blog.tektelic.lt/lorawan-sliuzu-zaibosauga/
+  lv: https://blog.tektelic.lv/lorawan-vartejas-zibensaizsardziba/
+  et: https://tektelic.ee/blogi/valispaigalduse-lorawan-luusi-piksekaitse/
+  fi: https://tektelic.fi/blogi/lorawan-yhdyskaytavan-ukkossuojaus/
 ---
-
 Kahel välitingimuste LoRaWAN-lüüsil võib andmelehel olla sama märge — „pikse eest kaitstud“ —, ent tugeva tormi ajal käituvad nad väga erinevalt. Üks jätkab tööd, teine võib seiskuda ja vajada remonti. Erinevus ei ole niivõrd loosungis, kuivõrd selles, kuidas kaitse on projekteeritud ja mitu eraldi maandust paigaldaja peab objektile tegema.
 
 ## Miks pikne, ESD ja liigpinge on katusel tavaline töökeskkond
@@ -40,4 +47,4 @@ Neid küsimusi tasub esitada ka siis, kui võrdlete välitingimuste lüüse, nag
 
 TEKTELIC tooteid müüb Eestis E2Technologies OÜ. Kui planeerite katusele või mastile paigaldatavat võrku, aitame valida lüüsi.
 
-Allikas: [TEKTELIC](https://tektelic.com/expertise/lorawan-gateway-lightning-and-esd-protection-built-in-vs-external/)
+Allikas ja foto: [TEKTELIC](https://tektelic.com/expertise/lorawan-gateway-lightning-and-esd-protection-built-in-vs-external/)
