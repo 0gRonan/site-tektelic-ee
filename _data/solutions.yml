@@ -39,33 +39,33 @@
   desc: Seadmete, tööriistade ja käru asukoha ning oleku jälgimine siseruumides ja õues, et vähendada kadusid ja otsimisaega.
   img: varade-jalgimine.jpg
   alt: Logistikaplats veokite ja konteineritega
-  products: [sparrow, stork, orca]
+  products: [sparrow, stork, orca, pelican]
   articles: [varade-jalgimine-ble-ja-gnss]
 - id: tootajate-ohutus
   title: Töötajate asukoha seire ja ohutushoiatused
   desc: Üksi töötavate inimeste ohutus ja asukoha jälgimine häirenupu ja hoiatustega tööstuskeskkonnas.
   img: tootajate-ohutus.jpg
   alt: Töötaja tööstuskeskkonnas
-  products: [seal, seal-ex, robin, chickadee]
+  products: [seal, seal-ex, robin, chickadee, finch, pelican-ex]
   articles: []
 - id: pollumajandus
   title: Mulla ja põllumajanduse seire
   desc: Mulla niiskuse, temperatuuri ja keskkonnanäitajate mõõtmine põldudel, et kastmist ja saaki tõhusamalt hallata.
   img: pollumajandus.jpg
   alt: Põld
-  products: [kiwi]
+  products: [kiwi, clover]
   articles: []
 - id: bms-integratsioon
   title: LoRaWAN-andurite integreerimine BMS-iga
   desc: Täiendage hoone juhtimissüsteemi (BMS) TEKTELIC juhtmevabade andurite andmetega, valides projektile sobiva integratsiooniarhitektuuri.
   img: bms-integratsioon.jpg
   alt: Juhtimiskeskus monitoridega
-  products: [breeze, comfort]
+  products: [breeze, comfort, harmony]
   articles: []
 - id: privaatne-lorawan
   title: Privaatne LoRaWAN-võrk
   desc: Looge oma LoRaWAN-võrk KONA lüüsidega, et tagada turvaline ja pikamaa ühendus andurite jaoks kogu objektil.
   img: privaatne-lorawan.jpg
   alt: Sidemast antennidega
-  products: [kona-micro, kona-enterprise, kona-macro, kona-mega]
+  products: [kona-micro, kona-enterprise, kona-macro, kona-mega, kona-photon]
   articles: [kuidas-valida-lorawan-luus]

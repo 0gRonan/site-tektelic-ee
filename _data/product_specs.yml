@@ -49,7 +49,7 @@ kona-micro:
   - kona-enterprise
   - kona-macro
   - kona-mega
-  - kona-macro-ex
+  - kona-photon
 kona-enterprise:
   official: https://tektelic.com/products/gateways/kona-enterprise-gateway/
   groups:
@@ -99,7 +99,7 @@ kona-enterprise:
   - kona-micro
   - kona-macro
   - kona-mega
-  - kona-macro-ex
+  - kona-photon
 kona-macro:
   official: https://tektelic.com/products/gateways/kona-macro-iot-gateway/
   groups:
@@ -149,7 +149,7 @@ kona-macro:
   - kona-micro
   - kona-enterprise
   - kona-mega
-  - kona-macro-ex
+  - kona-photon
 kona-macro-ex:
   official: https://tektelic.com/products/gateways/kona-macro-ex/
   groups:
@@ -257,7 +257,7 @@ kona-mega:
   - kona-micro
   - kona-enterprise
   - kona-macro
-  - kona-macro-ex
+  - kona-photon
   note: Allpool toodud andmed kehtivad 32-kanalilisele versioonile (EU868 jt piirkondlikud plaanid).
 kona-mega-ex:
   official: https://tektelic.com/products/gateways/kona-mega-ex-iot-gateway/
@@ -313,6 +313,57 @@ kona-mega-ex:
   - kona-enterprise
   - kona-macro
   - kona-macro-ex
+kona-photon:
+  official: https://tektelic.com/products/gateways/kona-photon/
+  groups:
+  - title: Üldandmed
+    rows:
+    - k: Kaitseaste (IP)
+      v: IP67
+    - k: Töötemperatuur
+      v: Laadimine −30 °C … +50 °C; tühjenemine −40 °C … +60 °C
+    - k: Töö-õhuniiskus
+      v: 10–100 % (kondenseeruv)
+    - k: Mõõtmed
+      v: '95 W: 970 x 540 x 120 mm; 50 W: 550 x 540 x 120 mm (ilma kinnituseta)'
+    - k: Kaal
+      v: '95 W: 21 kg; 50 W: 16 kg'
+    - k: Toide
+      v: Päikesepaneel sisemise akuga; sisemine aku 90 h; 5000 laadimistsüklit
+    - k: Energiatarve
+      v: 2,5 W
+    - k: Paigaldus
+      v: Mast, sein, torn / hoone
+    - k: Lisaomadused
+      v: Talub tuult 150 km/h; integreeritud liigpinge- ja välgukaitse
+  - title: Raadio ja ühendused
+    rows:
+    - k: Kanaliplaanid
+      v: Kõik globaalsed ISM-ribad (US915, EU868, AU915, AS923)
+    - k: Vastuvõtt / saatmine
+      v: Ajajaotusdupleks 8 Rx / 1 Tx
+    - k: Saatevõimsus
+      v: 14–27 dBm
+    - k: Vastuvõtu tundlikkus
+      v: −141 dBm (SF12, 293 bits/s)
+    - k: Mobiilside
+      v: Integreeritud modem; sisemised antennid, valikuline välisantenn; N-tüüp integreeritud liigpingekaitsega
+    - k: LoRa antenn
+      v: Välisantenn, N-tüüp integreeritud liigpingekaitsega
+    - k: GPS-antenn
+      v: Sisseehitatud GPS sisemise antenniga
+  - title: Sertifikaadid ja vastavus
+    rows:
+    - k: Vastavus
+      v: CE (RED 2014/53/EU), FCC, ISED
+    - k: Ohutus
+      v: UL / CSA / EN / IEC 62368-1
+  related:
+  - kona-micro
+  - kona-enterprise
+  - kona-macro
+  - kona-mega
+  note: Tehnilised andmed sellel lehel vastavad KONA Photon Gen 2 andmelehele. Pidev kättesaadavus sõltub päikesekiirgusest ja ümbritsevast temperatuurist.
 breeze:
   official: https://tektelic.com/products/sensors/breeze-co2-smart-room-sensor/
   groups:
@@ -371,8 +422,8 @@ breeze:
   related:
   - breeze-v
   - comfort
+  - harmony
   - tundra
-  - vivid-v2
 breeze-v:
   official: https://tektelic.com/products/sensors/breeze-v-occupancy-sensor/
   groups:
@@ -488,9 +539,9 @@ comfort:
       v: IEC 62368-1
   related:
   - breeze
+  - harmony
   - breeze-v
   - tundra
-  - vivid-v2
 tundra:
   official: https://tektelic.com/products/sensors/tundra-iot-cold-chain-monitoring-sensor/
   groups:
@@ -719,10 +770,129 @@ kiwi:
     - k: Ohutus
       v: IEC 62368-1
   related:
+  - clover
   - breeze
   - breeze-v
   - comfort
+clover:
+  official: https://tektelic.com/products/sensors/clover-agriculture-sensor/
+  groups:
+  - title: Üldandmed
+    rows:
+    - k: Kaitseaste (IP)
+      v: IP67
+    - k: Töötemperatuur
+      v: −20 °C … +60 °C
+    - k: Töö-õhuniiskus
+      v: 0–100 % (kondenseeruv)
+    - k: Mõõtmed
+      v: 120 x 90 x 161 mm (andur koos piidega)
+    - k: Kaal
+      v: 224 g (koos patareidega)
+    - k: Patarei
+      v: 1 x C-Cell LTC (8500 mAh)
+    - k: Patarei eluiga (aruandlusintervall / SF)
+      v: '11 aastat (15 min / SF7)
+
+        7 aastat (15 min / SF10, EU868)
+
+        5 aastat (15 min / SF10, US915)'
+  - title: Raadio ja ühendused
+    rows:
+    - k: Kanaliplaanid
+      v: EU868, US915, AU915, AS923-1/-2/-3/-4, IN865, KR920
+    - k: LoRa saatevõimsus (max)
+      v: 22 dBm
+    - k: LoRa tundlikkus
+      v: −137 dBm (SF12, 125 kHz)
+    - k: LoRaWAN-i seadmeklass
+      v: Class A
+    - k: LoRaWAN-i spetsifikatsioon
+      v: 1.0.2
+  - title: Mõõtmised ja funktsioonid
+    rows:
+    - k: Mullaniiskus
+      v: 1322 kHz kuni 1402 kHz (120 % GWC kuni 0 % GWC); ±1 kHz (10 % GWC)
+    - k: Mullatemperatuur
+      v: −15 °C … +60 °C; ±2 °C
+    - k: Temperatuur
+      v: '−20…0 °C: ±0,5 °C; 0…60 °C: ±0,3 °C'
+    - k: Õhuniiskus
+      v: '0–100 %; ±4 % (20–80 %: ±2 %)'
+    - k: Valgustatus
+      v: 0–65 535 lux
+    - k: MCU temperatuur
+      v: −20…60 °C; ±5 °C
+  - title: Sertifikaadid ja vastavus
+    rows:
+    - k: Vastavus
+      v: CE (RED), FCC, ISED; RoHS
+    - k: Ohutus
+      v: IEC 62368-1
+  related:
+  - kiwi
+  - breeze
+  - breeze-v
+  - comfort
+harmony:
+  official: https://tektelic.com/products/sensors/harmony-smart-lorawan-thermostat/
+  groups:
+  - title: Üldandmed
+    rows:
+    - k: Kaitseaste (IP)
+      v: IP30
+    - k: Töötemperatuur
+      v: 0 °C … 55 °C
+    - k: Töö-õhuniiskus
+      v: 5–95 % (mittekondenseeruv)
+    - k: Mõõtmed
+      v: 104 x 90 x 24 mm
+    - k: Toide
+      v: 100–240 VAC
+    - k: Paigaldus
+      v: Seinale (standardne termostaadikarp)
+  - title: Raadio ja ühendused
+    rows:
+    - k: Kanaliplaanid
+      v: EU868, US915, AU915, AS923-1/-2/-3/-4, IN865, KR920
+    - k: LoRa saatevõimsus (max)
+      v: 23 dBm
+    - k: LoRa tundlikkus
+      v: −137 dBm (SF12, 125 kHz)
+    - k: LoRaWAN-i seadmeklass
+      v: Class A ja Class C
+    - k: LoRaWAN-i spetsifikatsioon
+      v: 1.0.4
+  - title: Mõõtmised ja funktsioonid
+    rows:
+    - k: CO₂
+      v: 400–5000 ppm; ±100 ppm + 10 %
+    - k: Temperatuur
+      v: 0…55 °C; ±0,2 °C
+    - k: Õhuniiskus
+      v: 0–100 %; ±2 %
+    - k: Valgustatus
+      v: 5–1000 lux
+    - k: Juhtimisväljund
+      v: Relee (AC) ja analoog 0–10 V
+  - title: Ekraan
+    rows:
+    - k: Näidik
+      v: 3,5″ LCD (režiim, hetketemperatuur ja -niiskus, temperatuuriseade, töörežiim, ventilaatori kiirus, kuupäev ja kellaaeg)
+    - k: Nupud
+      v: Toide, temperatuur üles/alla, režiim, ventilaatori kiirus
+  - title: Sertifikaadid ja vastavus
+    rows:
+    - k: Vastavus
+      v: CE (RED), FCC, ISED; RoHS
+    - k: Ohutus
+      v: IEC 62368-1
+  related:
+  - breeze
+  - comfort
+  - breeze-v
   - tundra
+  note: Selle lehe tehnilised andmed vastavad HARMONY andmelehele (toide 100–240 VAC, nov 2026). Tootjal on ka eraldi 24 VAC variant (eraldi andmeleht).
 sparrow:
   official: https://tektelic.com/products/sensors/sparrow-enterprise-asset-tracker/
   groups:
@@ -775,8 +945,8 @@ sparrow:
   related:
   - stork
   - orca
-  - chickadee
-  - robin
+  - pelican
+  - pelican-ex
 stork:
   official: https://tektelic.com/products/sensors/stork-asset-tracker/
   groups:
@@ -831,8 +1001,8 @@ stork:
   related:
   - sparrow
   - orca
-  - chickadee
-  - robin
+  - pelican
+  - pelican-ex
 orca:
   official: https://tektelic.com/products/sensors/orca-industrial-gps-asset-tracker/
   groups:
@@ -885,8 +1055,118 @@ orca:
   related:
   - sparrow
   - stork
-  - chickadee
+  - pelican
+  - pelican-ex
+pelican:
+  official: https://tektelic.com/products/sensors/pelican-enterprise-outdoor-tracker/
+  groups:
+  - title: Üldandmed
+    rows:
+    - k: Kaitseaste (IP)
+      v: IP67
+    - k: Töötemperatuur
+      v: −40 °C … 70 °C
+    - k: Töö-õhuniiskus
+      v: 5–95 % (mittekondenseeruv)
+    - k: Mõõtmed
+      v: 65 x 45 x 41 mm (klambriga); 65 x 43 x 41 mm (ilma klambrita)
+    - k: Kaal
+      v: 120 g ilma klambrita (63,5 g korpus + 56,5 g patarei)
+    - k: Patarei
+      v: 1 x C-Cell LTC
+    - k: Patarei eluiga (aruandlusintervall / SF)
+      v: '17 aastat (jälgija, 60 min / SF7)
+
+        12 aastat (jälgija, 60 min / SF10)
+
+        4,5 aastat (majakas, 24 h / SF10)'
+  - title: Raadio ja ühendused
+    rows:
+    - k: Kanaliplaanid
+      v: EU868, US915, AU915, AS923-1/-2/-3/-4, IN865, KR920
+    - k: LoRa saatevõimsus (max)
+      v: 15 dBm
+    - k: LoRa tundlikkus
+      v: −137 dBm (SF12, 125 kHz)
+    - k: LoRaWAN-i seadmeklass
+      v: Class A
+    - k: LoRaWAN-i spetsifikatsioon
+      v: 1.0.4
+    - k: Bluetooth LE
+      v: BLE 5.2, 0 dBm
+  - title: Mõõtmised ja funktsioonid
+    rows:
+    - k: BLE protokollid
+      v: iBeacon, Eddystone UID, Eddystone TLM
+    - k: Kiirendusandur
+      v: Mõõtevahemik ±2 / ±4 / ±8 / ±16 g; diskreetimissagedus 1–400 Hz
+  - title: Sertifikaadid ja vastavus
+    rows:
+    - k: Vastavus
+      v: CE (RED), FCC, ISED; RoHS
+    - k: Ohutus
+      v: IEC 62368-1
+  related:
+  - sparrow
+  - stork
+  - orca
+  - pelican-ex
+pelican-ex:
+  official: https://tektelic.com/products/sensors/pelican-ex-enterprise-atex-outdoor-tracker/
+  groups:
+  - title: Üldandmed
+    rows:
+    - k: Kaitseaste (IP)
+      v: IP67
+    - k: Töötemperatuur
+      v: −20 °C … 50 °C
+    - k: Töö-õhuniiskus
+      v: 10–100 % (mittekondenseeruv)
+    - k: Mõõtmed
+      v: 68 x 42 x 33 mm (ilma kinnitusdetailideta)
+    - k: Kaal
+      v: 107,8 g ilma klambrita (51,3 g korpus + 56,5 g patarei)
+    - k: Patarei
+      v: 1 x C-Cell LTC
+    - k: Patarei eluiga (aruandlusintervall / SF)
+      v: '10 aastat (jälgija, 60 min / SF10)
+
+        3 aastat (majakas, 24 h / SF10)'
+  - title: Raadio ja ühendused
+    rows:
+    - k: Kanaliplaanid
+      v: EU868, US915, AU915, AS923-1/-2/-3/-4, IN865, KR920
+    - k: LoRa saatevõimsus (max)
+      v: 15 dBm
+    - k: LoRa tundlikkus
+      v: −137 dBm (SF12, 125 kHz)
+    - k: LoRaWAN-i seadmeklass
+      v: Class A
+    - k: LoRaWAN-i spetsifikatsioon
+      v: 1.0.2
+    - k: Bluetooth LE
+      v: BLE 5.0, 0 dBm
+  - title: Mõõtmised ja funktsioonid
+    rows:
+    - k: BLE protokollid
+      v: iBeacon, Eddystone UID, Eddystone TLM
+    - k: Kiirendusandur
+      v: Mõõtevahemik ±2 / ±4 / ±8 / ±16 g; diskreetimissagedus 1–400 Hz
+  - title: Sertifikaadid ja vastavus
+    rows:
+    - k: Ex-sertifitseerimine
+      v: ATEX Zone 1/21 (tootja andmeleht)
+    - k: ATEX-märgistus
+      v: 'II 2G Ex Ia IIC T4 Gb
+
+        II 2D Ex Ia IIIC T135 °C Db'
+    - k: Vastavus
+      v: CE (RED), FCC, ISED
+  related:
+  - seal
+  - seal-ex
   - robin
+  - chickadee
 chickadee:
   official: https://tektelic.com/products/sensors/chickadee-wearable-badge-tracker/
   groups:
@@ -944,7 +1224,7 @@ chickadee:
   - seal
   - seal-ex
   - robin
-  - sparrow
+  - finch
 robin:
   official: https://tektelic.com/products/sensors/robin-outdoor-panic-button/
   groups:
@@ -1000,7 +1280,63 @@ robin:
   - seal
   - seal-ex
   - chickadee
-  - sparrow
+  - finch
+finch:
+  official: https://tektelic.com/products/sensors/finch-safealert-indoor-sensor/
+  groups:
+  - title: Üldandmed
+    rows:
+    - k: Kaitseaste (IP)
+      v: IP30
+    - k: Töötemperatuur
+      v: −20 °C … 70 °C
+    - k: Töö-õhuniiskus
+      v: 5–95 % (mittekondenseeruv)
+    - k: Mõõtmed
+      v: 70 x 25 x 28 mm (ilma klambrita)
+    - k: Kaal
+      v: 28,3 g (korpus) + 17,5 g (patarei) = 45,8 g
+    - k: Patarei
+      v: 1 x AA LTC
+    - k: Patarei eluiga (aruandlusintervall / SF)
+      v: '5 aastat (jälgija, 60 min / SF7)
+
+        3 aastat (jälgija, 60 min / SF10)
+
+        16 kuud (majakas, 24 h / SF10)'
+  - title: Raadio ja ühendused
+    rows:
+    - k: Kanaliplaanid
+      v: EU868, US915, AU915, AS923-1/-2/-3/-4, IN865, KR920
+    - k: LoRa saatevõimsus (max)
+      v: 15 dBm
+    - k: LoRa tundlikkus
+      v: −137 dBm (SF12, 125 kHz)
+    - k: LoRaWAN-i seadmeklass
+      v: Class A
+    - k: LoRaWAN-i spetsifikatsioon
+      v: 1.0.4
+    - k: Bluetooth LE
+      v: BLE 5.2, 0 dBm
+  - title: Mõõtmised ja funktsioonid
+    rows:
+    - k: BLE protokollid
+      v: iBeacon, Eddystone UID, Eddystone TLM
+    - k: Kiirendusandur
+      v: Mõõtevahemik ±2 / ±4 / ±8 / ±16 g; diskreetimissagedus 1–400 Hz
+    - k: Vaikimisi aruandlus
+      v: Vaikimisi 1 asukohateade 60 min järel tavarežiimis ja 1 min järel hädaolekus
+  - title: Sertifikaadid ja vastavus
+    rows:
+    - k: Vastavus
+      v: CE (RED), FCC, ISED; RoHS
+    - k: Ohutus
+      v: IEC 62368-1
+  related:
+  - seal
+  - seal-ex
+  - robin
+  - chickadee
 seal:
   official: https://tektelic.com/products/sensors/seal-wearable-gps-tracker/
   groups:
@@ -1058,7 +1394,7 @@ seal:
   - seal-ex
   - robin
   - chickadee
-  - sparrow
+  - finch
 seal-ex:
   official: https://tektelic.com/products/sensors/seal-ex-wearable-atex-safety-gps-tracker/
   groups:
@@ -1118,7 +1454,7 @@ seal-ex:
   - seal
   - robin
   - chickadee
-  - sparrow
+  - finch
 memo:
   official: https://tektelic.com/products/sensors/memo-multi-purpose-display-tablet/
   groups:
@@ -1226,3 +1562,54 @@ tempo:
   related:
   - breeze-v
   - memo
+ebeat:
+  official: https://tektelic.com/products/sensors/ebeat-arm-band-iot-device/
+  groups:
+  - title: Üldandmed
+    rows:
+    - k: Kaitseaste (IP)
+      v: IP22
+    - k: Töötemperatuur
+      v: 5 °C … 40 °C
+    - k: Töö-õhuniiskus
+      v: 15–90 %
+    - k: Mõõtmed
+      v: Seade 66,0 x 36,2 x 11,7 mm; rihm 450,0 x 28,0 x 5,0 mm
+    - k: Kaal
+      v: Seade 45 g (koos patareiga); rihm 10 g
+    - k: Patarei
+      v: 1 x Panasonic CR2477 (1000 mAh)
+    - k: Patarei eluiga (aruandlusintervall / SF)
+      v: 90 päeva (5 min / SF10); 110 päeva (5 min / SF7)
+  - title: Raadio ja ühendused
+    rows:
+    - k: Kanaliplaanid
+      v: EU868, US915, AU915, AS923-1/-2/-3/-4, IN865, KR920
+    - k: LoRa saatevõimsus (max)
+      v: 14 dBm
+    - k: LoRa tundlikkus
+      v: −137 dBm (SF12, 125 kHz)
+    - k: LoRaWAN-i seadmeklass
+      v: Class A
+    - k: LoRaWAN-i spetsifikatsioon
+      v: 1.0.4
+  - title: Mõõtmised ja funktsioonid
+    rows:
+    - k: Pulss
+      v: 30–240 bpm; ±3 bpm
+    - k: Hingamissagedus
+      v: 4–36 bpm; ±2 bpm; 1 rpm
+    - k: SpO₂
+      v: 70–100 %; ±4 %
+    - k: Naha temperatuur
+      v: 30 °C … 43 °C; ±0,3 °C
+    - k: Pulisageduse varieeruvus
+      v: 0–255 ms
+  - title: Sertifikaadid ja vastavus
+    rows:
+    - k: Vastavus
+      v: FCC, ISED; RoHS
+    - k: Ohutus
+      v: IEC 60601-1 (pending)
+  related: []
+  note: 'FDA 510(k): pending (tootja andmelehe järgi). Tooteohutus: IEC 60601-1 (pending).'

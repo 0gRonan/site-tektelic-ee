@@ -11,6 +11,7 @@ pages:
   "/kontakt/": /yhteystiedot/
   "/privaatsuspoliitika/": /tietosuoja/
   "/edasimuuja/": /jalleenmyyja/
+  "/tarvikud/": /lisavarusteet/
 posts:
   kuidas-valida-lorawan-luus: /blogi/lorawan-yhdyskaytavan-valinta/
   co2-seire-koolides-ja-kontorites: /blogi/co2-seuranta-kouluissa-ja-toimistoissa/
