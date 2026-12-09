@@ -1,0 +1,66 @@
+---
+layout: default
+permalink: /lahendused/temperatuuri-ja-niiskuse-seire-ilma-pilveta/
+title: "Temperatuuri ja niiskuse seire ilma pilveta"
+description: "Temperatuuri ja niiskuse seire teie enda serveris: TEKTELIC LoRaWAN-andurid, privaatne võrk, häired e-posti ja SMS-iga. Ilma pilve ja püsitasuta."
+image: /assets/img/posts/temperature-monitoring-on-premise.webp
+image_alt: "TEKTELIC KONA Micro lüüs, TUNDRA- ja COMFORT-andurid"
+translations:
+  et: https://tektelic.ee/lahendused/temperatuuri-ja-niiskuse-seire-ilma-pilveta/
+  fi: https://tektelic.fi/ratkaisut/lampotilan-ja-kosteuden-valvonta-ilman-pilvea/
+---
+<nav class="chips" aria-label="breadcrumb"><a href="{{ '/lahendused/' | relative_url }}">← Lahendused</a></nav>
+<div class="hero-home">
+  <div>
+    <p class="eyebrow">Lahendus</p>
+    <h1>Temperatuuri ja niiskuse seire ilma pilveta</h1>
+    <p class="lead">Tsentraliseeritud temperatuuri ja niiskuse seire külmkambrites, külmikutes, sügavkülmikutes, ladudes ja tootmisalades — privaatse LoRaWAN-võrgu kaudu ning teie enda serverisse paigaldatud seireplatvormiga. Ilma pilveteenuse ja püsitasuta.</p>
+    <div class="actions">
+      <a class="btn btn-lg" href="{{ site.contact_url | relative_url }}#contact-form">{{ site.t.cta_button }}</a>
+      <a class="btn-ghost" href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a>
+    </div>
+  </div>
+  <div class="hero-img"><img src="{{ '/assets/img/posts/temperature-monitoring-on-premise.webp' | relative_url }}" alt="TEKTELIC KONA Micro lüüs, TUNDRA- ja COMFORT-andurid" width="1200" height="675"></div>
+</div>
+<section class="block prose"><h2>Väljakutse</h2><p>Toidu-, ravimi- ja logistikaettevõtted peavad tõendama, et iga külmkamber, külmik ja laoruum on püsinud lubatud piirides. Käsitsi mõõtmine ja paberpäevikud on aeglased ja lünklikud ning paljud pilvepõhised seireteenused lisavad kuutasu ja saadavad tootmisandmed ettevõttest välja. Kui IT-poliitika nõuab, et andmed jääksid kohalikku võrku, selline lahendus ei sobi.</p></section>
+<section class="block prose"><h2>Kuidas see töötab</h2><p>TEKTELIC COMFORT-andurid mõõdavad jahedaid ja mõõduka temperatuuriga ruume, tööstuslikud TUNDRA-andurid (IP67) aga külmkambreid, külmikuid, sügavkülmikuid ja konteinereid. Vaikimisi mõõdetakse iga 30 minuti järel (kaugseadistusega kuni iga 5 minuti järel) ja piirväärtuse ületamisel saadetakse andmed kohe. TUNDRA hoiab mõõtmisi kohalikus mälus ja saadab need pärast sidekatkestust uuesti. Etherneti ja LTE-varuühendusega KONA Micro siselüüsid edastavad andmed privaatse LoRaWAN-võrgu kaudu LoRaWAN-võrguserverisse ja MQTT-maaklerisse, mis toidavad teie serveris virtuaalmasinas Docker-rakendusena töötavat seireplatvormi. Kasutajad avavad töölauad brauseris kohalikus võrgus.</p></section>
+<section class="block"><h2>Arhitektuur</h2>
+<div class="grid grid-3">
+  <div class="card"><h3>Andurid</h3><ul><li>TEKTELIC COMFORT — jahedad ja mõõduka temperatuuriga ruumid</li><li>TEKTELIC TUNDRA (IP67) — külmkambrid, külmikud, sügavkülmikud, konteinerid</li></ul></div>
+  <div class="card"><h3>Privaatne LoRaWAN-võrk</h3><ul><li>KONA Micro siselüüsid Etherneti ja LTE-varuühendusega</li><li>LoRaWAN-võrguserver (kaasas)</li><li>MQTT-maakler</li></ul></div>
+  <div class="card"><h3>Platvorm teie serveris</h3><ul><li>Töölauad tsoonide ja mõõtepunktide kaupa</li><li>Piirväärtused ja häireviivitused iga punkti jaoks</li><li>Häirete eskaleerimine e-posti ja SMS-iga mitmel tasemel</li><li>Igapäevane Exceli aruanne e-postiga</li><li>Rollipõhiste õigustega kasutajakontod</li><li>Auditilogi: häired, kinnitamised ja seadistuse muudatused</li><li>Piiramatu andmeajalugu</li></ul></div>
+</div></section>
+<section class="block"><h2>Tarne algusest lõpuni</h2><p>Vastutame kogu ahela eest: mõõtepunktide nimekirjast kuni kasutusele võetud süsteemini.</p><ol><li>Mõõtepunktide nimekiri ja piirväärtused, kokku lepitud koos teiega</li><li>TEKTELIC andurid ja lüüsid paigaldusvalmis, koos paigaldusjuhendiga</li><li>Kaugkasutuselevõtt: lüüsid, võrguserver, MQTT, platvormi paigaldus, turvaseadistus ja varunduse skript</li><li>Iga punkti kontroll, kaugkoolitus ja kasutuselevõtu aruanne</li><li>Soovi korral: paigaldus kohapeal kohaliku paigaldaja poolt, iga-aastane tugi ja hooldus</li></ol></section>
+<section class="block two-col">
+  <div class="prose"><h2>Eelised</h2><ul><li>Andmed jäävad teie serverisse ja kohalikku võrku</li><li>Ilma pilveteenuse ja püsitasuta — tähtajatu litsents</li><li>Juhtmevabad patareitoitel andurid: igasse punkti pole vaja kaablit vedada</li><li>Vahetatavad liitiumpatareid, mitmeaastane tööiga ja hoiatus tühjeneva patarei kohta</li><li>Punktipõhine häireviivitus väldib valehäireid uste avamisel</li><li>Täielik jälgitavus auditite ja kvaliteedikontrolli jaoks (nt HACCP)</li></ul></div>
+  <aside class="card"><h2>Mõõdetavad parameetrid</h2><ul><li>Temperatuur igas ruumis, külmikus, sügavkülmikus või konteineris</li><li>Suhteline õhuniiskus seal, kus see on oluline</li><li>Piirväärtuste ületamised ja häirete kinnitamised</li><li>Anduri patarei tase ja raadioühenduse olek</li></ul></aside>
+</section>
+<section class="block"><h2>Kasutusvaldkonnad</h2>
+<div class="grid grid-4">
+  <div class="card"><h3>Külmkambrid ja sügavkülmikud</h3><p>Pidev temperatuurikontroll ja kohene häire piirväärtuse ületamisel.</p></div>
+  <div class="card"><h3>Tootmisalad</h3><p>Temperatuur ja niiskus tsoonide kaupa, rollipõhise ligipääsuga vahetuse- ja tootmisjuhtidele.</p></div>
+  <div class="card"><h3>Laod ja välikonteinerid</h3><p>Varustus- ja logistikaladusid jälgitakse samas võrgus.</p></div>
+  <div class="card"><h3>Külmikud</h3><p>Kõik punktid ühel töölaual ja igapäevane aruanne kvaliteedimeeskonnale.</p></div>
+</div></section>
+<section class="block two-col">
+  <div class="prose"><h2>Ühendused ja aruanded</h2><ul><li>LoRaWAN-võrguserver ja MQTT-maakler on kaasas</li><li>E-posti häired teie SMTP-relee kaudu</li><li>SMS-häired teie ettevõtte nimel avatud SMS API konto kaudu</li><li>Igapäevane Exceli aruanne e-postiga</li><li>Liidestus ERP, SCADA, BMS-i või kvaliteedisüsteemidega on võimalik eraldi projektina</li></ul></div>
+  <aside class="card"><h2>Kellele</h2><ul><li>Toidu- ja piimatööstus</li><li>Külmladustus ja logistika</li><li>Apteegid ja laborid</li><li>Jaekaubandus ja toitlustus</li><li>Rangete IT-reeglitega tööstusettevõtted</li></ul></aside>
+</section>
+<section class="block"><h2>Seotud tooted</h2>
+<p class="tags"><a href="{{ '/tooted/comfort/' | relative_url }}">COMFORT</a>, <a href="{{ '/tooted/tundra/' | relative_url }}">TUNDRA</a>, <a href="{{ '/tooted/kona-micro/' | relative_url }}">KONA Micro</a></p>
+<p class="tags"><strong>Seotud artikkel:</strong> <a href="{{ '/blogi/temperatuuri-seire-ilma-pilveta/' | relative_url }}">Temperatuuri seire ilma pilveta: süsteem teie enda serveris</a></p>
+</section>
+<section class="block prose"><h2>Korduma kippuvad küsimused</h2>
+<details><summary><strong>Kas pilveteenust on vaja?</strong></summary><p>Ei. Võrguserver, MQTT-maakler ja seireplatvorm töötavad teie enda serveris. Andmed jäävad teie võrku ja püsitasu ei ole.</p></details>
+<details><summary><strong>Millist serverit on vaja?</strong></summary><p>Virtuaalmasinat, millel on 2 vCPU-d, 4 GB muutmälu ja 50 GB kettaruumi ning Ubuntu 22.04 LTS või uuem, koos administraatori ligipääsuga kasutuselevõtu ajaks.</p></details>
+<details><summary><strong>Kes andurid paigaldab?</strong></summary><p>Seadmed tarnitakse paigaldusvalmis koos paigaldusjuhendiga. Teie meeskond paigaldab need, seejärel võtame meie võrgu ja platvormi kaugelt kasutusele ning kontrollime iga punkti. Soovi korral on võimalik paigaldus kohapeal kohaliku paigaldaja poolt.</p></details>
+<details><summary><strong>Mis juhtub, kui raadioühendus katkeb?</strong></summary><p>TUNDRA-andurid salvestavad mõõtmised kohalikku mällu ja saadavad need pärast ühenduse taastumist uuesti, nii et ajalukku ei teki lünki. Lüüsidel on LTE-varuühendus.</p></details>
+<details><summary><strong>Kas saab jälgida ülimadala temperatuuriga sügavkülmikuid?</strong></summary><p>Jah, sobiva vahemiku välise sondiga saatjaga. Mudel kinnitatakse iga projekti jaoks koos tootjaga.</p></details>
+<details><summary><strong>Kas andurid on sertifitseeritud?</strong></summary><p>Andurid tarnitakse tootja kalibreerimisandmete ja ELi vastavusdeklaratsioonidega. Ametliku metroloogilise taatluse teeb akrediteeritud labor; aitame vajadusel kontaktiga.</p></details>
+</section>
+<section class="cta cta-band">
+  <h2>Soovite temperatuuri seiret ilma pilveta?</h2>
+  <p>Saatke meile oma mõõtepunktide nimekiri – koostame lahenduse ja pakkumise teie objektile.</p>
+  <a class="btn btn-lg" href="{{ site.contact_url | relative_url }}#contact-form">{{ site.t.cta_button }}</a>
+  <a class="btn-ghost" href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a>
+</section>

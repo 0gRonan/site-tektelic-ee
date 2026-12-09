@@ -34,6 +34,15 @@
   alt: Külmladu koridor
   products: [tundra]
   articles: [temperatuuri-ja-kulmaahela-seire]
+- id: temperatuuri-seire-ilma-pilveta
+  title: Temperatuuri ja niiskuse seire ilma pilveta
+  desc: Tsentraliseeritud temperatuuri ja niiskuse seire privaatse LoRaWAN-võrgu ja teie enda serverisse paigaldatud seireplatvormiga. Ilma pilveteenuse ja püsitasuta.
+  img: temperatuuri-seire-ilma-pilveta.jpg
+  alt: TEKTELIC KONA Micro lüüs, TUNDRA- ja COMFORT-andurid
+  more: "Töölauad tsoonide ja punktide kaupa, piirväärtused ja häireviivitused, häirete eskaleerimine e-posti ja SMS-iga, igapäevane Exceli aruanne, rollipõhised kasutajad, auditilogi ja piiramatu andmeajalugu. Seadmed tarnitakse paigaldusvalmis, kasutuselevõtt toimub kaugelt."
+  url: /lahendused/temperatuuri-ja-niiskuse-seire-ilma-pilveta/
+  products: [comfort, tundra, kona-micro]
+  articles: [temperatuuri-seire-ilma-pilveta]
 - id: varade-jalgimine
   title: Varade jälgimine
   desc: Seadmete, tööriistade ja käru asukoha ning oleku jälgimine siseruumides ja õues, et vähendada kadusid ja otsimisaega.
