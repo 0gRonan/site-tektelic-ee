@@ -1,0 +1,48 @@
+# LoRaWAN-andurid ja -lüüsid Eestis | TEKTELIC Eesti
+
+> TEKTELIC tööstusliku klassi LoRaWAN-andurid ja -lüüsid hoonete, ruumide ja keskkonna juhtmevabaks seireks Eestis. Operaator: E2Technologies OÜ.
+
+Language: Eesti (et). Site: https://tektelic.ee/
+
+## English summary
+
+TEKTELIC Eesti — Estonian site presenting TEKTELIC industrial-grade LoRaWAN sensors and gateways for wireless monitoring of buildings, rooms and the environment in Estonia. Operator: E2Technologies OÜ.
+
+## Contact
+
+- Email: info@0gbaltics.com
+
+## Key pages
+
+- [LoRaWAN-andurid ja -lüüsid Eestis | TEKTELIC Eesti](https://tektelic.ee/): TEKTELIC tööstusliku klassi LoRaWAN-andurid ja -lüüsid hoonete, ruumide ja keskkonna juhtmevabaks seireks Eestis. Operaator: E2Technologies OÜ.
+- [Tooted – LoRaWAN-lüüsid ja -andurid | TEKTELIC](https://tektelic.ee/tooted/): TEKTELIC KONA LoRaWAN-lüüsid, keskkonnaandurid, jälgijad, E-Ink ekraanid, kantavad seireseadmed ja tarvikud – tootevalik Eesti projektidele.
+- [Lahendused – LoRaWAN hoonetele ja varadele | TEKTELIC](https://tektelic.ee/lahendused/): CO₂ ja õhukvaliteet, ruumide täituvus, veelekked, külmaahela seire, varade jälgimine, BMS-i integreerimine ja privaatne LoRaWAN-võrk TEKTELIC seadmetega.
+- [Temperatuuri ja niiskuse seire ilma pilveta | TEKTELIC](https://tektelic.ee/lahendused/temperatuuri-ja-niiskuse-seire-ilma-pilveta/): Temperatuuri ja niiskuse seire teie enda serveris: TEKTELIC LoRaWAN-andurid, privaatne võrk, häired e-posti ja SMS-iga. Ilma pilve ja püsitasuta.
+- [Blogi – LoRaWAN ja IoT-seire Eestis | TEKTELIC](https://tektelic.ee/blogi/): Artiklid LoRaWAN-ist, IoT-andurite ja juhtmevabast seirest Eestis – juhendid, võrdlused ja nõuanded TEKTELIC seadmete valikuks.
+- [Meist – E2Technologies OÜ | TEKTELIC](https://tektelic.ee/meist/): E2Technologies OÜ haldab veebilehte tektelic.ee ning pakub TEKTELIC LoRaWAN-lüüse ja -andureid Eestis. Konsultatsioon, integratsioon ja tugi.
+- [Kontakt – küsi pakkumist | TEKTELIC](https://tektelic.ee/kontakt/): Kirjeldage oma projekti – aitame valida sobivad TEKTELIC LoRaWAN-lüüsid ja -andurid ning koostame pakkumise. E-post info@0gbaltics.com.
+- [TEKTELIC edasimüüja Eestis | TEKTELIC](https://tektelic.ee/edasimuuja/): Where to buy TEKTELIC in Estonia — E2Technologies OÜ. KONA LoRaWAN-lüüsid ja -andurid, hinnapäring (price on request / quote).
+- [Privaatsuspoliitika | TEKTELIC](https://tektelic.ee/privaatsuspoliitika/): Kuidas E2Technologies OÜ töötleb isikuandmeid veebilehel tektelic.ee, sh kontaktivormi kaudu esitatud päringute korral.
+- [Tarvikud – antennid, PoE ja kaablid | TEKTELIC](https://tektelic.ee/tarvikud/): TEKTELIC LoRaWAN-tarvikud Eestis – EU868 antennid, PoE-seadmed, RF-kaabel ja BLE-majakas. Hind on saadaval hinnapäringu alusel (price on request).
+- [TEKTELIC KONA Micro Gen 2 – LoRaWAN-lüüs | TEKTELIC](https://tektelic.ee/tooted/kona-micro/): Siseruumide LoRaWAN-lüüs Etherneti, kahe SIM-kaardiga mobiilse ühenduse ja varuakuga.
+- [TEKTELIC KONA Enterprise – LoRaWAN-lüüs | TEKTELIC](https://tektelic.ee/tooted/kona-enterprise/): Välitingimuste LoRaWAN-lüüs Etherneti ja mobiilse andmesidega, integreeritud antennide ja PoE-toitega.
+- [TEKTELIC KONA Macro – LoRaWAN-lüüs | TEKTELIC](https://tektelic.ee/tooted/kona-macro/): IP67 korpusega LoRaWAN-lüüs Etherneti ja mobiilse ühendusega ulatuslikele andurivõrkudele.
+- [TEKTELIC KONA Macro Ex – LoRaWAN-lüüs | TEKTELIC](https://tektelic.ee/tooted/kona-macro-ex/): Tööstuslikele paigaldustele mõeldud LoRaWAN-lüüs tootja deklareeritud ATEX Zone 1 kaitsega.
+- [TEKTELIC KONA Mega – LoRaWAN-lüüs | TEKTELIC](https://tektelic.ee/tooted/kona-mega/): EU868 lüüs mitme antenni vastuvõtuga ja IP67 korpusega tihedatele LoRaWAN-andurivõrkudele.
+- [TEKTELIC KONA Mega Ex – LoRaWAN-lüüs | TEKTELIC](https://tektelic.ee/tooted/kona-mega-ex/): EU868 lüüs IP67 korpusega ning tootja deklareeritud ATEX/IECEx Zone 2 ja 22 kaitsega.
+- [TEKTELIC KONA Photon Gen 2 – LoRaWAN-lüüs | TEKTELIC](https://tektelic.ee/tooted/kona-photon/): Päikesetoitega välitingimuste LoRaWAN-lüüs sisemise akuga, mobiilside tagasiühenduse ja GPS-iga autonoomsetele kaugpaigaldistele.
+- [TEKTELIC LoRaWAN BREEZE | TEKTELIC](https://tektelic.ee/tooted/breeze/): Siseruumide CO₂-andur temperatuuri, niiskuse, valgustatuse ja õhurõhu seireks.
+- [TEKTELIC LoRaWAN BREEZE-V | TEKTELIC](https://tektelic.ee/tooted/breeze-v/): Siseruumide CO₂- ja keskkonnaparameetrite andur PIR-kohaloleku tuvastusega.
+- [TEKTELIC LoRaWAN COMFORT v2 | TEKTELIC](https://tektelic.ee/tooted/comfort/): Keskkonnaseire andur temperatuuri, niiskuse, valgustatuse ja lekete jälgimiseks.
+- [TEKTELIC LoRaWAN TUNDRA | TEKTELIC](https://tektelic.ee/tooted/tundra/): LoRaWAN-i temperatuuri- ja niiskusandur külmaruumidele, külmikutele ja sügavkülmikutele valikulise välissondiga.
+- [TEKTELIC LoRaWAN VIVID v2 | TEKTELIC](https://tektelic.ee/tooted/vivid-v2/): LoRaWAN-andur termilise kohaloleku tuvastusega töökohtades ning temperatuuri-, niiskus- ja valgusmõõtmistega.
+- [TEKTELIC LoRaWAN VIVID v3 | TEKTELIC](https://tektelic.ee/tooted/vivid-v3/): LoRaWAN-andur ruumide kohaloleku ja liikumise tuvastamiseks PIR-i ning temperatuuri-, niiskus- ja valgusmõõtmistega.
+- [TEKTELIC LoRaWAN KIWI | TEKTELIC](https://tektelic.ee/tooted/kiwi/): LoRaWAN-andur mullavee pinge, mullatemperatuuri ja ümbritseva keskkonna seireks.
+- [TEKTELIC LoRaWAN CLOVER | TEKTELIC](https://tektelic.ee/tooted/clover/): LoRaWAN-andur mullaniiskuse, mullatemperatuuri ning ümbritseva temperatuuri, niiskuse ja valgustatuse seireks.
+- [TEKTELIC LoRaWAN HARMONY | TEKTELIC](https://tektelic.ee/tooted/harmony/): LoRaWAN-termostaat CO₂, temperatuuri, niiskuse ja valgustatuse mõõtmise ning kütte-ventilatsiooni juhtimisega.
+- [TEKTELIC LoRaWAN SPARROW | TEKTELIC](https://tektelic.ee/tooted/sparrow/): Ühendab LoRaWAN-i ja BLE varade asukoha seireks siseruumides; töötab jälgija või majakana.
+- [TEKTELIC LoRaWAN STORK | TEKTELIC](https://tektelic.ee/tooted/stork/): LoRaWAN-i varade jälgija GNSS-i, BLE ja Wi-Fi skaneerimisega siseruumides ja õues.
+- [TEKTELIC LoRaWAN ORCA | TEKTELIC](https://tektelic.ee/tooted/orca/): LoRaWAN-i GPS-jälgija konteinerite, transpordi ja tööstusseadmete asukoha seireks.
+- [TEKTELIC LoRaWAN PELICAN | TEKTELIC](https://tektelic.ee/tooted/pelican/): Tugev LoRaWAN- ja BLE-varade jälgija, mis töötab jälgija või majakana.
+
+Full list of pages: https://tektelic.ee/sitemap.xml
