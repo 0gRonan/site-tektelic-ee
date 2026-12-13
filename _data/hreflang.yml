@@ -23,3 +23,21 @@ posts:
   mullaniiskuse-andurid-kuidas-valida: /blogi/maankosteusanturit-kuinka-valita/
   amr-voi-ami-nutikas-arvestus: /blogi/amr-vai-ami-alykas-mittarointi/
   valispaigalduse-lorawan-luusi-piksekaitse: /blogi/lorawan-yhdyskaytavan-ukkossuojaus/
+
+# Pages équivalentes sur tektelic.lv / tektelic.lt (hreflang réciproques)
+baltic:
+  "/":
+    lv: https://tektelic.lv/
+    lt: https://tektelic.lt
+  "/tooted/":
+    lv: https://tektelic.lv/produkti
+    lt: https://tektelic.lt/produktai
+  "/lahendused/":
+    lv: https://tektelic.lv/risinajumi
+    lt: https://tektelic.lt/sprendimai
+  "/meist/":
+    lv: https://tektelic.lv/par-mums
+    lt: https://tektelic.lt/apie-mus
+  "/kontakt/":
+    lv: https://tektelic.lv/kontakti
+    lt: https://tektelic.lt/kontaktai
